@@ -54,6 +54,30 @@
 }
   </script>
   <link rel="stylesheet" href="team-interactive.css?v=f71ecbe24737">
+  <style>
+    /* The About page team shares one responsive grid. */
+    .qrate-team { scroll-margin-top:clamp(5.75rem,8vw,7rem); }
+    .qrate-team #project-team { scroll-margin-top:clamp(5.75rem,8vw,7rem); }
+    .qrate-team .qrate-team-lead { margin-block-end:.95rem; }
+    .qrate-team .qrate-team-founder { grid-template-columns:clamp(6rem,13vw,9rem) minmax(0,1fr); }
+    .qrate-team .qrate-team-founder figure { min-height:6.75rem; }
+    .qrate-team .qrate-team-founder figure img { inset:0; width:100%; height:100%; object-fit:cover; object-position:center 37%; transform:none; }
+    .qrate-team .qrate-team-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+    .qrate-team .qrate-team-card summary { display:grid; grid-template-columns:clamp(5.25rem,8vw,6.5rem) minmax(0,1fr); min-height:clamp(5.25rem,8vw,6.5rem); }
+    .qrate-team .qrate-team-card .qrate-team-portrait { height:100%; aspect-ratio:auto; }
+    .qrate-team .qrate-team-card .qrate-team-portrait img[src^="data:image/"] { inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 42%; transform-origin:50% 45%; }
+    .qrate-team .qrate-team-label { min-width:0; grid-template-columns:minmax(0,1fr) auto; gap:.4rem; padding:.62rem clamp(.55rem,1.05vw,.9rem); }
+    .qrate-team .qrate-team-label strong { overflow-wrap:anywhere; }
+    .qrate-team .qrate-team-toggle { align-self:center; }
+    @media(max-width:900px) {
+      .qrate-team .qrate-team-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media(max-width:545px) {
+      .qrate-team .qrate-team-grid { grid-template-columns:minmax(0,1fr); gap:.5rem; }
+      .qrate-team .qrate-team-card summary { grid-template-columns:5.25rem minmax(0,1fr); min-height:5.25rem; }
+      .qrate-team .qrate-team-label { padding:.55rem .75rem; }
+    }
+  </style>
 </head>
 <body class="studio-page page-about bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
@@ -145,7 +169,6 @@
       <div class="qrate-team-wrap">
         <header class="qrate-team-lead">
           <div><h2 id="qrate-team-heading">Our team</h2><p class="qrate-team-intro">Meet the people who plan the campaign, run the shoot and bring the edit together.</p></div>
-          <img src="assets/team/qrate-gradient-wordmark.svg" width="1002" height="286" alt="" aria-hidden="true">
         </header>
         <article class="qrate-team-founder" aria-labelledby="qrate-founder-name">
           <figure class="qrate-team-portrait"><img src="photos/team/babu.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></figure>
