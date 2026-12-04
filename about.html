@@ -59,9 +59,6 @@
     .qrate-team { scroll-margin-top:clamp(5.75rem,8vw,7rem); }
     .qrate-team #project-team { scroll-margin-top:clamp(5.75rem,8vw,7rem); }
     .qrate-team .qrate-team-lead { margin-block-end:.95rem; }
-    .qrate-team .qrate-team-founder { grid-template-columns:clamp(6rem,13vw,9rem) minmax(0,1fr); }
-    .qrate-team .qrate-team-founder figure { min-height:6.75rem; }
-    .qrate-team .qrate-team-founder figure img { inset:0; width:100%; height:100%; object-fit:cover; object-position:center 37%; transform:none; }
     .qrate-team .qrate-team-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
     .qrate-team .qrate-team-card summary { display:grid; grid-template-columns:clamp(5.25rem,8vw,6.5rem) minmax(0,1fr); min-height:clamp(5.25rem,8vw,6.5rem); }
     .qrate-team .qrate-team-card .qrate-team-portrait { height:100%; aspect-ratio:auto; }
@@ -170,14 +167,6 @@
         <header class="qrate-team-lead">
           <div><h2 id="qrate-team-heading">Our team</h2><p class="qrate-team-intro">Meet the people who plan the campaign, run the shoot and bring the edit together.</p></div>
         </header>
-        <article class="qrate-team-founder" aria-labelledby="qrate-founder-name">
-          <figure class="qrate-team-portrait"><img src="photos/team/babu.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></figure>
-          <div class="qrate-team-founder-copy">
-            <h3 id="qrate-founder-name">Babu Kamanzi</h3>
-            <p class="qrate-team-role">Founder &amp; Creative Director</p>
-            <p>Babu leads Qrate’s creative direction and works with clients on strategy.</p>
-          </div>
-        </article>
         <ul class="qrate-team-grid" role="list">
           <li><details class="qrate-team-card" name="qrate-person">
             <summary aria-label="Irebe Noella, Communications Manager: profile">
@@ -206,6 +195,13 @@
               <span class="qrate-team-label"><span><strong>Hervé</strong><small class="qrate-team-role">Videographer</small></span><span class="qrate-team-toggle" aria-hidden="true"></span></span>
             </summary>
             <p class="qrate-team-detail">Supports field production and camera coverage on shoots.</p>
+          </details></li>
+          <li><details class="qrate-team-card" name="qrate-person">
+            <summary aria-label="Babu Kamanzi, Founder &amp; Creative Director: profile">
+              <span class="qrate-team-portrait" style="--portrait-left:-9%;--portrait-top:-4%"><img src="photos/team/babu.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span>
+              <span class="qrate-team-label"><span><strong>Babu Kamanzi</strong><small class="qrate-team-role">Founder &amp; Creative Director</small></span><span class="qrate-team-toggle" aria-hidden="true"></span></span>
+            </summary>
+            <p class="qrate-team-detail">Babu leads Qrate’s creative direction and works with clients on strategy.</p>
           </details></li>
           <li id="project-team"><details class="qrate-team-card" name="qrate-person">
             <summary aria-label="Eji, Impact Designer: profile">
