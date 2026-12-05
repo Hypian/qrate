@@ -31,10 +31,17 @@
   <meta name="twitter:description" content="Short guides on donor updates, programme reporting, interviews and photo consent."/>
   <meta name="twitter:image" content="https://www.qrate.rw/og-image.jpg"/>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="styles.css?v=r3"/>
+  <link rel="stylesheet" href="styles.css?v=r4"/>
   <link rel="stylesheet" href="ui/layout.css?v=72b7a96a9b">
-  <link rel="stylesheet" href="studio.css?v=r3">
-  <link rel="stylesheet" href="site.css?v=r3">
+  <link rel="stylesheet" href="studio.css?v=r4">
+  <link rel="stylesheet" href="site.css?v=r4">
+  <script>
+    // Old links to the guide pop-ups (/resources#res-1 to #res-6) open the guide pages.
+    (function () {
+      var map = { '#res-1': 'documenting-a-programme', '#res-2': 'when-to-update-supporters', '#res-3': 'questions-for-a-creative-agency', '#res-4': 'impact-report-outline', '#res-5': 'field-interview-prompts', '#res-6': 'photography-and-consent' };
+      if (map[location.hash]) location.replace('/guides/' + map[location.hash]);
+    })();
+  </script>
 </head>
 <body class="studio-page page-resources bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
@@ -156,7 +163,7 @@
       <div class="editorial-wrap">
         <h2>Guides and checklists</h2>
         <div class="editorial-grid guide-library">
-          <article>
+          <article id="res-1">
             <div class="guide-sleeve tone-1">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -167,9 +174,9 @@
               </div>
             </div>
             <p>Describe the work, make space for participants and check the evidence.</p>
-            <a class="editorial-link" href="#res-1" data-guide="res-1" aria-haspopup="dialog">Read the guide</a>
+            <a class="editorial-link" href="/guides/documenting-a-programme">Read the guide</a>
           </article>
-          <article>
+          <article id="res-2">
             <div class="guide-sleeve tone-2">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -180,9 +187,9 @@
               </div>
             </div>
             <p>Plan four moments around your grant and reporting dates.</p>
-            <a class="editorial-link" href="#res-2" data-guide="res-2" aria-haspopup="dialog">Open the planning checklist</a>
+            <a class="editorial-link" href="/guides/when-to-update-supporters">Open the planning checklist</a>
           </article>
-          <article>
+          <article id="res-3">
             <div class="guide-sleeve tone-3">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -193,9 +200,9 @@
               </div>
             </div>
             <p>Ask these before commissioning production or design.</p>
-            <a class="editorial-link" href="#res-3" data-guide="res-3" aria-haspopup="dialog">Read the questions</a>
+            <a class="editorial-link" href="/guides/questions-for-a-creative-agency">Read the questions</a>
           </article>
-          <article>
+          <article id="res-4">
             <div class="guide-sleeve tone-4">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -206,9 +213,9 @@
               </div>
             </div>
             <p>Use these questions to plan a report of the right length for your readers.</p>
-            <a class="editorial-link" href="#res-4" data-guide="res-4" aria-haspopup="dialog">Read the outline</a>
+            <a class="editorial-link" href="/guides/impact-report-outline">Read the outline</a>
           </article>
-          <article>
+          <article id="res-5">
             <div class="guide-sleeve tone-5">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -219,9 +226,9 @@
               </div>
             </div>
             <p>Start with what someone did, noticed and wants others to understand.</p>
-            <a class="editorial-link" href="#res-5" data-guide="res-5" aria-haspopup="dialog">Read the prompts</a>
+            <a class="editorial-link" href="/guides/field-interview-prompts">Read the prompts</a>
           </article>
-          <article>
+          <article id="res-6">
             <div class="guide-sleeve tone-6">
               <div class="guide-cover">
                 <span class="cover-imprint" aria-hidden="true"></span>
@@ -232,93 +239,11 @@
               </div>
             </div>
             <p>Agree permission, sharing and how you’ll respond to concerns.</p>
-            <a class="editorial-link" href="#res-6" data-guide="res-6" aria-haspopup="dialog">Read the consent checklist</a>
+            <a class="editorial-link" href="/guides/photography-and-consent">Read the consent checklist</a>
           </article>
         </div>
       </div>
     </section>
-    <dialog class="editorial-dialog guide-dialog" id="res-1" aria-labelledby="res-1-title">
-      <div>
-        <h2 id="res-1-title">Documenting a programme in three steps</h2>
-        <ol>
-          <li>Describe the activity, who took part and when.</li>
-          <li>Let participants decide what they want to share and how they are identified.</li>
-          <li>Give each figure a source. Distinguish the activity you recorded from an outcome you can support.</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
-<dialog class="editorial-dialog guide-dialog" id="res-2" aria-labelledby="res-2-title">
-      <div>
-        <h2 id="res-2-title">When to update supporters</h2>
-        <ol>
-          <li>Confirm reporting dates with your funder. Write down the audience and who owns each update.</li>
-          <li>Schedule a field update while people and material are available.</li>
-          <li>Gather records, quotes and approved photographs.</li>
-          <li>Leave time for Finance and programme staff to review the draft.</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
-<dialog class="editorial-dialog guide-dialog" id="res-3" aria-labelledby="res-3-title">
-      <div>
-        <h2 id="res-3-title">Five questions to ask a creative agency</h2>
-        <ol>
-          <li>Who will produce the work locally?</li>
-          <li>How will you handle consent?</li>
-          <li>Can we see relevant samples?</li>
-          <li>Which editable or raw files are included?</li>
-          <li>Who approves what, and when?</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
-<dialog class="editorial-dialog guide-dialog" id="res-4" aria-labelledby="res-4-title">
-      <div>
-        <h2 id="res-4-title">Four sections for an impact report</h2>
-        <ol>
-          <li>What changed? State the period and the source of each figure.</li>
-          <li>What did the programme do? Describe the activities and who took part.</li>
-          <li>How was funding used? Check financial figures with the person responsible.</li>
-          <li>What comes next? Identify the next steps and what still needs to be learned.</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
-<dialog class="editorial-dialog guide-dialog" id="res-5" aria-labelledby="res-5-title">
-      <div>
-        <h2 id="res-5-title">Three prompts for a field interview</h2>
-        <ol>
-          <li>What did you do?</li>
-          <li>What changed for you, if anything?</li>
-          <li>What would you want someone who wasn’t there to understand?</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
-<dialog class="editorial-dialog guide-dialog" id="res-6" aria-labelledby="res-6-title">
-      <div>
-        <h2 id="res-6-title">Photography and consent checklist</h2>
-        <ol>
-          <li>Explain where the images may appear and ask whether the person wants to take part.</li>
-          <li>Agree how someone can raise a concern or request withdrawal. Explain the limits once material is published.</li>
-          <li>Keep the context. Don’t stage distress or edit an image in a way that changes its meaning.</li>
-        </ol>
-        <form method="dialog">
-          <button class="editorial-button">Close guide</button>
-        </form>
-      </div>
-    </dialog>
 
     <section class="hq-close" aria-labelledby="close-title">
       <div class="hq-wrap hq-close-grid">
@@ -414,6 +339,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=r3"></script>
+  <script src="script.js?v=r4"></script>
 </body>
 </html>
