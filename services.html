@@ -47,8 +47,10 @@
 }
   </script>
   <link rel="stylesheet" href="/astryx.css?v=a1">
+<link rel="stylesheet" href="/ds.css?v=ds2">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
-<body class="studio-page page-services bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
+<body class="studio-page ds-page page-services bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
   <div id="progress"></div>
 
@@ -125,73 +127,133 @@
   </div>
 
   <main id="main-content" tabindex="-1" class="flex-grow -mt-20">
-<section class="hero-kraft editorial-hero services-hero">
-      <div class="editorial-wrap">
-        <div class="services-lead">
-          <h1>Communications services</h1>
-          <div>
-            <p>Get a team to plan the work, document what happens and turn it into material people can use.</p>
-            <a class="studio-jump" href="#commission">Explore services</a>
+    <section class="hero-kraft ds-hero" aria-labelledby="services-title">
+      <div class="ds-wrap">
+        <div class="ds-hero-top">
+          <div class="ds-hero-copy">
+            <span class="ds-eyebrow">Services</span>
+            <h1 id="services-title" class="ds-display">Film, design and reports people <span class="hq-hl">use.</span></h1>
+          </div>
+          <div class="ds-hero-side">
+            <p class="ds-lede">Get a team to plan the work, document what happens and turn it into material people can use.</p>
+            <div class="ds-actions">
+              <a class="ds-btn" href="/contact">Start a project
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a class="ds-btn ds-btn--ghost" href="#commission">Explore services</a>
+            </div>
           </div>
         </div>
-        <fieldset class="work-viewer">
-          <legend class="visually-hidden">See Qrate’s work by format</legend>
-          <div class="viewer-controls">
-            <label><input type="radio" name="work-format" value="photo" aria-controls="view-photo" checked><span>Photography</span></label>
-            <label><input type="radio" name="work-format" value="film" aria-controls="view-film"><span>Film</span></label>
-            <label><input type="radio" name="work-format" value="print" aria-controls="view-print"><span>Print</span></label>
+        <div class="ds-hero-media ds-viewer">
+          <div class="ds-tabs" role="tablist" aria-label="See Qrate’s work by format">
+            <button type="button" role="tab" id="tab-photo" aria-controls="view-photo" aria-selected="true">Photography</button>
+            <button type="button" role="tab" id="tab-film" aria-controls="view-film" aria-selected="false" tabindex="-1">Film</button>
+            <button type="button" role="tab" id="tab-print" aria-controls="view-print" aria-selected="false" tabindex="-1">Print</button>
           </div>
-          <div class="viewer-screen">
-            <figure id="view-photo" class="viewer-slide slide-photo">
-              <img src="photos/bts-5.webp" alt="Students work together at a classroom computer." width="1400" height="933" decoding="async" loading="eager">
-              <figcaption>
-                <strong>In the classroom</strong>
-                <a class="editorial-link" href="/education/">See our education work</a>
-              </figcaption>
-            </figure>
-            <figure id="view-film" class="viewer-slide slide-film">
-              <img src="photos/ntare-stem-film.webp" alt="Students in a Ntare Louisenlund School STEM classroom." decoding="async" loading="lazy">
-              <figcaption>
-                <strong>Ntare Louisenlund School</strong>
-                <a class="editorial-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the STEM film</a>
-              </figcaption>
-            </figure>
-            <figure id="view-print" class="viewer-slide slide-print">
-              <img src="photos/hope-haven-spread.webp" alt="Two yearbook pages show the 2026 graduates in green stoles and class photographs." decoding="async" loading="lazy">
-              <figcaption>
-                <strong>Hope Haven yearbook</strong>
-                <a class="editorial-link" href="https://heyzine.com/flip-book/5e792f1985.html#page/20">Open the yearbook</a>
-              </figcaption>
-            </figure>
-          </div>
-        </fieldset>
+          <figure id="view-photo" class="ds-slide is-active" role="tabpanel" aria-labelledby="tab-photo">
+            <img src="photos/bts-5.webp" alt="Students work together at a classroom computer." width="1400" height="933" decoding="async" loading="eager">
+            <figcaption><strong>In the classroom</strong><a class="ds-link" href="/education/">See our education work</a></figcaption>
+          </figure>
+          <figure id="view-film" class="ds-slide" role="tabpanel" aria-labelledby="tab-film" aria-hidden="true">
+            <img src="photos/ntare-stem-film.webp" alt="Students in a Ntare Louisenlund School STEM classroom." decoding="async" loading="lazy">
+            <figcaption><strong>Ntare Louisenlund School</strong><a class="ds-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the STEM film</a></figcaption>
+          </figure>
+          <figure id="view-print" class="ds-slide" role="tabpanel" aria-labelledby="tab-print" aria-hidden="true">
+            <img src="photos/hope-haven-spread.webp" alt="Two yearbook pages show the 2026 graduates in green stoles and class photographs." decoding="async" loading="lazy">
+            <figcaption><strong>Hope Haven yearbook</strong><a class="ds-link" href="https://heyzine.com/flip-book/5e792f1985.html#page/20">Open the yearbook</a></figcaption>
+          </figure>
+        </div>
+        <div class="ds-facts">
+          <div class="ds-fact"><strong>6 services</strong><span>From a single film to a full campaign</span></div>
+          <div class="ds-fact"><strong>One team</strong><span>The people who plan the brief deliver it</span></div>
+          <div class="ds-fact"><strong>Kigali-based</strong><span>Working in Rwanda, Tanzania and Kenya</span></div>
+        </div>
       </div>
     </section>
-    <section class="hq-section hq-light services-commission" id="commission" aria-labelledby="commission-title">
-      <div class="hq-wrap">
-        <h2 id="commission-title" class="hq-h2">What you can commission</h2>
-        <div class="services-featured">
-          <article>
-            <figure><img src="photos/ntare-stem-film.webp" alt="Students in a STEM classroom at Ntare Louisenlund School, from the school’s film." width="1000" height="563" loading="lazy" decoding="async"></figure>
-            <h3>Film and photography</h3>
-            <p>Documentary films, interviews, event coverage and photography on location. Before the shoot, we agree what can be filmed and shared.</p>
-            <a class="hq-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the Ntare STEM film</a>
+
+    <section class="ds-section" id="commission" aria-labelledby="commission-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="commission-title" class="ds-h2">What you can commission</h2>
+          <p class="ds-body">Most projects start with one of these two. We agree what will be filmed, photographed or designed, and who approves it, before work begins.</p>
+        </div>
+        <div class="ds-features">
+          <article class="ds-feature">
+            <figure class="ds-media"><img src="photos/hero-2.webp" alt="A construction worker in a hard hat and orange vest on a building site, photographed on location." width="1920" height="1280" loading="lazy" decoding="async"></figure>
+            <div class="ds-feature-copy">
+              <span class="ds-tag">01 · Film and photography</span>
+              <h3 class="ds-h2">Stories filmed where the work happens</h3>
+              <p class="ds-body">Documentary films, interviews, event coverage and photography on location. Before the shoot, we agree what can be filmed and shared.</p>
+              <ul class="ds-chips" aria-label="Included">
+                <li>Documentary films</li><li>Interviews</li><li>Event coverage</li><li>Photography</li>
+              </ul>
+              <a class="ds-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the Ntare STEM film</a>
+            </div>
           </article>
-          <article>
-            <figure><img src="assets/starlight/pages/02.webp" alt="A page from Starlight Africa’s brand guide." width="1600" height="1227" loading="lazy" decoding="async"></figure>
-            <h3>Brand identity and design</h3>
-            <p>Visual identities, brand guides, templates, presentations and campaign artwork that hold together across print and screen.</p>
-            <a class="hq-link" href="/starlight-africa">See the Starlight Africa identity</a>
+          <article class="ds-feature">
+            <figure class="ds-media ds-media--contain"><img src="assets/starlight/pages/02.webp" alt="A page from Starlight Africa’s brand guide." width="1600" height="1227" loading="lazy" decoding="async"></figure>
+            <div class="ds-feature-copy">
+              <span class="ds-tag">02 · Brand identity and design</span>
+              <h3 class="ds-h2">A look that holds together everywhere</h3>
+              <p class="ds-body">Visual identities, brand guides, templates, presentations and campaign artwork that hold together across print and screen.</p>
+              <ul class="ds-chips" aria-label="Included">
+                <li>Visual identity</li><li>Brand guides</li><li>Templates</li><li>Presentations</li><li>Campaign artwork</li>
+              </ul>
+              <a class="ds-link" href="/starlight-africa">See the Starlight Africa identity</a>
+            </div>
           </article>
         </div>
-        <dl class="rule-list services-list">
-          <div><dt>Reports and publications</dt><dd>Writing, editing and design for annual reports, policy briefs and magazines, using approved records and figures.<br><a class="hq-link" href="/case-study">Read how we made Hope Haven’s magazine</a></dd></div>
-          <div><dt>Campaigns and social</dt><dd>Content planning, email and social assets, with publishing support where it is part of the scope.<br><a class="hq-link" href="/work#campaigns">See campaign work</a></dd></div>
-          <div><dt>Communications for schools</dt><dd>Show families a school day through film and photography, and give supporters reports they can read and share.<br><a class="hq-link" href="/education/">Explore education work</a></dd></div>
-          <div><dt>Websites and landing pages</dt><dd>Build or update campaign and programme pages. We agree separately who maintains the site after launch.</dd></div>
-        </dl>
       </div>
     </section>
+
+    <section class="ds-section" aria-labelledby="more-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="more-title" class="ds-h2">More ways we help</h2>
+          <p class="ds-body">Add these to a film or identity project, or commission them on their own.</p>
+        </div>
+        <ul class="ds-index" data-preview role="list">
+          <li><a class="ds-index-row" href="/case-study" data-img="photos/hope-haven-spread.webp">
+            <span class="ds-num">03</span><h3 class="ds-h3">Reports and publications</h3>
+            <p>Writing, editing and design for annual reports, policy briefs and magazines, using approved records and figures.</p>
+            <span class="ds-index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a></li>
+          <li><a class="ds-index-row" href="/work#campaigns" data-img="photos/hero-5.webp">
+            <span class="ds-num">04</span><h3 class="ds-h3">Campaigns and social</h3>
+            <p>Content planning, email and social assets, with publishing support where it is part of the scope.</p>
+            <span class="ds-index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a></li>
+          <li><a class="ds-index-row" href="/education/" data-img="photos/hero-3.webp">
+            <span class="ds-num">05</span><h3 class="ds-h3">Communications for schools</h3>
+            <p>Show families a school day through film and photography, and give supporters reports they can read and share.</p>
+            <span class="ds-index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a></li>
+          <li><a class="ds-index-row" href="/contact" data-img="photos/qrate-website-preview.webp">
+            <span class="ds-num">06</span><h3 class="ds-h3">Websites and landing pages</h3>
+            <p>Build or update campaign and programme pages. We agree separately who maintains the site after launch.</p>
+            <span class="ds-index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ds-band-outer">
+      <section class="ds-band" aria-labelledby="process-title">
+        <div class="ds-wrap">
+          <div class="ds-head">
+            <h2 id="process-title" class="ds-h2">How a project runs</h2>
+            <p class="ds-body">Agree what the work needs to do, who approves it and where it will be used.</p>
+          </div>
+          <div class="ds-steps" role="list">
+            <span class="ds-steps-line" aria-hidden="true"><i></i></span>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">1</span><h3 class="ds-h3">Agree the brief</h3><p>Set the audience, outputs, budget and approval dates before booking a crew.</p></div>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">2</span><h3 class="ds-h3">Make the work</h3><p>We plan the shoot or design, check the facts with your team and share a cut or draft for review.</p></div>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">3</span><h3 class="ds-h3">Hand it over</h3><p>We deliver the files and versions agreed for the channels your team uses.</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
     <section class="hq-close" aria-labelledby="close-title">
       <div class="hq-wrap hq-close-grid">
         <h2 id="close-title" class="hq-display">Have a project in mind?</h2>
@@ -289,5 +351,9 @@
   </footer>
 
   <script src="script.js?v=r4"></script>
+<script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
+<script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
+<script defer src="/motion.js?v=ds2"></script>
 </body>
 </html>

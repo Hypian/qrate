@@ -75,8 +75,10 @@
     }
   </style>
   <link rel="stylesheet" href="/astryx.css?v=a1">
+<link rel="stylesheet" href="/ds.css?v=ds2">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
-<body class="studio-page page-about bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
+<body class="studio-page ds-page page-about bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
   <div id="progress"></div>
 
@@ -153,38 +155,52 @@
   </div>
 
   <main id="main-content" tabindex="-1" class="flex-grow -mt-20">
-<section class="hero-kraft about-hero" aria-labelledby="about-heading">
-      <div class="hq-wrap about-hero-grid">
-        <div class="about-hero-copy">
-          <h1 id="about-heading">The creative team behind your <span class="hq-hl">mission.</span></h1>
-          <p class="hq-lede">Qrate is a creative communications agency for nonprofits, foundations, schools and social enterprises. We plan campaigns and make films, designs and reports that help people understand the work and how to support it.</p>
-          <div class="hq-actions">
-            <a class="hq-link hq-link-light" href="#team">Meet the team</a>
-            <a class="hq-link hq-link-light" href="https://www.youtube.com/watch?v=aBFEGb-I4Y4">Watch the film on YouTube</a>
+    <section class="hero-kraft ds-hero" aria-labelledby="about-heading">
+      <div class="ds-wrap">
+        <div class="ds-hero-top">
+          <div class="ds-hero-copy">
+            <span class="ds-eyebrow">About Qrate</span>
+            <h1 id="about-heading" class="ds-display">The creative team behind your <span class="hq-hl">mission.</span></h1>
+          </div>
+          <div class="ds-hero-side">
+            <p class="ds-lede">Qrate is a creative communications agency for nonprofits, foundations, schools and social enterprises. We plan campaigns and make films, designs and reports that help people understand the work and how to support it.</p>
+            <div class="ds-actions">
+              <a class="ds-btn" href="#team">Meet the team <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a class="ds-btn ds-btn--ghost" href="https://www.youtube.com/watch?v=aBFEGb-I4Y4">Watch the film on YouTube</a>
+            </div>
           </div>
         </div>
-        <div class="about-film">
+        <div class="ds-hero-media ds-hero-media--film">
           <video aria-label="Who we are: a short film about Qrate" width="1280" height="720" controls muted playsinline preload="none" poster="photos/qrate-who-we-are.webp">
             <source src="assets/film/who-we-are.mp4" type="video/mp4">
           </video>
         </div>
+        <div class="ds-facts">
+          <div class="ds-fact"><strong>Kigali</strong><span>Our base, with work in Tanzania and Kenya</span></div>
+          <div class="ds-fact"><strong><span data-count="11">11</span> people</strong><span>Strategy, film, design and web in one team</span></div>
+          <div class="ds-fact"><strong><span data-count="10">10</span> organisations</strong><span>Schools, nonprofits and social enterprises</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="hq-section hq-light about-story" aria-labelledby="about-story-title">
-      <div class="hq-wrap about-story-grid">
-        <figure class="about-story-photo">
-          <img src="photos/hero-3.webp" alt="Students and a teacher at work in a school classroom." width="1920" height="1280" loading="lazy" decoding="async">
-        </figure>
-        <div class="about-story-copy">
-          <h2 id="about-story-title" class="hq-h2">One team from the brief to the edit</h2>
-          <p>Our team plans the campaign, runs the shoot and brings the edit together, so the people who agreed the brief are the people who deliver it.</p>
-          <p>We work in Kigali and Tanzania, and have also worked in Kenya. Our Rwanda crew has filmed and photographed for partners’ teams overseas, including Hope Haven’s US communications team.</p>
-          <a class="hq-link" href="/philosophy">How we work</a>
+    <section class="ds-section" aria-labelledby="about-story-title">
+      <div class="ds-wrap">
+        <h2 id="about-story-title" class="visually-hidden">One team from the brief to the edit</h2>
+        <p class="ds-statement">Our team plans the campaign, runs the shoot and brings the edit together, so the people who agreed the brief are the people who deliver it.</p>
+      </div>
+    </section>
+
+    <section class="ds-section" aria-labelledby="where-title">
+      <div class="ds-wrap ds-split">
+        <figure class="ds-media"><img src="photos/hero-1.webp" alt="Hope Haven graduates in gowns and green stoles celebrate together." width="1920" height="1280" loading="lazy" decoding="async"></figure>
+        <div class="ds-stack">
+          <h2 id="where-title" class="ds-h2">Rooted in Kigali, working across the region</h2>
+          <p class="ds-body">We work in Kigali and Tanzania, and have also worked in Kenya. Our Rwanda crew has filmed and photographed for partners’ teams overseas, including Hope Haven’s US communications team.</p>
+          <a class="ds-link" href="/philosophy">How we work</a>
         </div>
       </div>
-      <div class="hq-wrap about-clients">
-        <p class="about-clients-title">Organisations we’ve worked with</p>
+      <div class="ds-wrap ds-logos">
+        <p class="ds-logos-title">Organisations we’ve worked with</p>
         <div class="qrate-marquee" data-client-marquee>
           <div class="qrate-marquee-window" tabindex="0" role="region" aria-label="Client logos">
             <div class="qrate-logo-track">
@@ -218,11 +234,30 @@
         </div>
       </div>
     </section>
-    <section class="qrate-team" id="team" aria-labelledby="qrate-team-heading">
-      <div class="qrate-team-wrap">
-        <header class="qrate-team-lead">
-          <div><h2 id="qrate-team-heading">Our team</h2><p class="qrate-team-intro">Meet the people who plan the campaign, run the shoot and bring the edit together.</p></div>
-        </header>
+
+    <div class="ds-band-outer">
+      <section class="ds-band" aria-labelledby="values-title">
+        <div class="ds-wrap">
+          <div class="ds-head">
+            <h2 id="values-title" class="ds-h2">Four decisions that shape the work</h2>
+            <p class="ds-body">Check the facts, respect the people in the story and make things the client can keep using.</p>
+          </div>
+          <ul class="ds-principles" role="list">
+            <li><span class="ds-num">01</span><h3 class="ds-h3">Accuracy first</h3><p>Check names, dates and figures with the people who own them.</p></li>
+            <li><span class="ds-num">02</span><h3 class="ds-h3">Dignity is the brief</h3><p>Let people choose what to share. Never ask someone to recreate distress for the camera.</p></li>
+            <li><span class="ds-num">03</span><h3 class="ds-h3">Evidence over hype</h3><p>Give the source and period behind a result. Leave out claims you cannot support.</p></li>
+            <li><span class="ds-num">04</span><h3 class="ds-h3">Make work the client can reuse</h3><p>Agree which files, templates and instructions the client needs at handover.</p></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="qrate-team ds-section" id="team" aria-labelledby="qrate-team-heading">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="qrate-team-heading" class="ds-h2">Our team</h2>
+          <p class="ds-body">Meet the people who plan the campaign, run the shoot and bring the edit together. Open a card to read what each person does.</p>
+        </div>
         <ul class="qrate-team-grid" role="list">
           <li id="project-team"><details class="qrate-team-card" name="qrate-person">
             <summary aria-label="Babu Kamanzi, Founder &amp; Creative Director: profile">
@@ -402,6 +437,10 @@
 
   <script src="script.js?v=r4"></script>
   <script defer src="client-marquee.js?v=a69dd7ae238b"></script>
+<script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
+<script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
+<script defer src="/motion.js?v=ds2"></script>
 </body>
 </html>
 

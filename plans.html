@@ -36,8 +36,10 @@
   <link rel="stylesheet" href="studio.css?v=r4">
   <link rel="stylesheet" href="site.css?v=r4">
   <link rel="stylesheet" href="/astryx.css?v=a1">
+<link rel="stylesheet" href="/ds.css?v=ds2">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
-<body class="studio-page page-plans bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
+<body class="studio-page ds-page page-plans bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
   <div id="progress"></div>
 
@@ -114,119 +116,104 @@
   </div>
 
   <main id="main-content" tabindex="-1" class="flex-grow -mt-20">
-<section class="hero-kraft editorial-hero">
-      <div class="editorial-wrap editorial-hero-grid hero-with-art">
-        <div>
-          <h1>Ways to work with Qrate</h1>
-          <p>Choose one project, a campaign or ongoing support. We agree what’s included before work starts.</p>
-        </div>
-        <div class="hero-art">
-          <div class="photo-strip plans-strip">
-            <figure class="photo-frame">
-              <img src="photos/bts-6.webp" alt="A graduation portrait." loading="eager" decoding="async">
-            </figure>
-            <figure class="photo-frame">
-              <img src="photos/hero-2.webp" alt="A worker in a hard hat and safety vest on a building site." loading="eager" decoding="async">
-            </figure>
+    <section class="hero-kraft ds-hero" aria-labelledby="plans-title">
+      <div class="ds-wrap">
+        <div class="ds-hero-top">
+          <div class="ds-hero-copy">
+            <span class="ds-eyebrow">Plans</span>
+            <h1 id="plans-title" class="ds-display">Ways to work with <span class="hq-hl">Qrate</span></h1>
+          </div>
+          <div class="ds-hero-side">
+            <p class="ds-lede">Choose one project, a campaign or ongoing support. We agree what’s included before work starts.</p>
+            <div class="ds-actions">
+              <a class="ds-btn" href="#scopes">Compare scopes <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a class="ds-btn ds-btn--ghost" href="https://calendly.com/qrate-stu/30min" target="_blank" rel="noopener noreferrer">Book a call</a>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="hq-section hq-light" id="scopes" aria-labelledby="scope-title">
-      <div class="hq-wrap">
-        <h2 id="scope-title" class="hq-h2">Choose a scope</h2>
-        <div class="scope-cols">
-          <article class="scope-col">
-            <h3>One project</h3>
-            <p>A documentary, publication or brand assignment with a fixed set of outputs.</p>
-            <ul>
-              <li>An agreed team, deliverables and schedule</li>
-              <li>Set review dates and revision rounds</li>
-              <li>Final files in the formats you need</li>
-            </ul>
-            <p class="scope-fit"><strong>Good for:</strong> a graduation film, an annual report or a new identity.</p>
-            <a class="hq-link" href="/contact">Get a project quote</a>
-          </article>
-          <article class="scope-col">
-            <h3>A campaign</h3>
-            <p>Planning and production for a launch, fundraising appeal or awareness campaign.</p>
-            <ul>
-              <li>Channels, content and a publishing plan</li>
-              <li>Review points before anything goes out</li>
-              <li>What you’ll measure, agreed up front</li>
-            </ul>
-            <p class="scope-fit"><strong>Good for:</strong> an appeal, an event or a programme launch.</p>
-            <a class="hq-link" href="/contact">Discuss a campaign</a>
-          </article>
-          <article class="scope-col">
-            <h3>Ongoing support</h3>
-            <p>A monthly scope for content planning, filming, design or publishing.</p>
-            <ul>
-              <li>Monthly deliverables and field visits</li>
-              <li>Agreed revisions and response times</li>
-              <li>One team that learns your work over time</li>
-            </ul>
-            <p class="scope-fit"><strong>Good for:</strong> organisations that report or publish every month.</p>
-            <a class="hq-link" href="/contact">Discuss regular support</a>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section class="hq-section hq-light work-section-rule" aria-labelledby="cost-title">
-      <div class="hq-wrap consent-grid plans-cost">
-        <div>
-          <h2 id="cost-title" class="hq-h2">What affects the cost</h2>
-          <p class="plans-cost-note">We quote each scope after a short call, so the price matches what you need to make.</p>
-        </div>
-        <dl class="rule-list">
-          <div><dt>Days on location</dt><dd>How many shoot days, where they are and how much travel is involved.</dd></div>
-          <div><dt>Number of outputs</dt><dd>One film or several cut-downs, one report or a set of social assets and translations.</dd></div>
-          <div><dt>Timeline</dt><dd>Tight deadlines need more people working at the same time.</dd></div>
-          <div><dt>Review rounds</dt><dd>How many people sign off each stage and how many rounds of changes are included.</dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="editorial-section editorial-tint">
-      <div class="editorial-wrap story-split">
-        <div>
-          <h2>Working across locations?</h2>
-          <p>We can coordinate remotely and produce work in Rwanda. Tell us where the work needs to happen.</p>
-          <div class="editorial-links">
-            <a class="editorial-link" href="/case-study">See the Hope Haven assignment</a>
-          </div>
-        </div>
-        <figure class="photo-frame">
-          <img src="photos/hope-haven-student-life.webp" alt="Hope Haven students and staff stand beside a RwandAir aircraft." loading="lazy" decoding="async">
+        <figure class="ds-hero-media">
+          <img src="photos/bts-1.webp" alt="Graduates in gowns and green stoles celebrate together outdoors." width="1400" height="933" loading="eager" decoding="async" style="object-position:50% 30%">
+          <figcaption class="ds-caption">Hope Haven graduation, Kigali</figcaption>
         </figure>
       </div>
     </section>
-    <section class="editorial-section ">
-      <div class="editorial-wrap">
-        <h2>Questions about scope and pricing</h2>
-        <div class="editorial-faq">
-          <details>
-            <summary>How do you price a project?</summary>
-            <p>We agree the outputs, review dates and what the quote includes before production starts.</p>
-          </details>
-          <details>
-            <summary>What’s the minimum commitment?</summary>
-            <p>We agree the initial term before signing.</p>
-          </details>
-          <details>
-            <summary>Can we start with one project?</summary>
-            <p>Yes. Start with a film, report or campaign. If you need ongoing support later, we can agree a new scope.</p>
-          </details>
-          <details>
-            <summary>What should we agree before filming?</summary>
-            <p>Discuss consent, supervision and permission to share the finished work with the partner before booking the shoot.</p>
-          </details>
-          <details>
-            <summary>Can you work with an overseas team?</summary>
-            <p>Yes. We produced interviews, photographs and footage in Rwanda for Hope Haven’s US communications team.</p>
-          </details>
+
+    <section class="ds-section" id="scopes" aria-labelledby="scope-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="scope-title" class="ds-h2">Choose a scope</h2>
+          <p class="ds-body">Start with the one that fits the work in front of you. You can agree a new scope later.</p>
+        </div>
+        <div class="ds-plans">
+          <article class="ds-plan">
+            <span class="ds-num">01</span>
+            <h3 class="ds-h3">One project</h3>
+            <p>A documentary, publication or brand assignment with a fixed set of outputs.</p>
+            <ul><li>An agreed team, deliverables and schedule</li><li>Set review dates and revision rounds</li><li>Final files in the formats you need</li></ul>
+            <p class="ds-plan-fit"><strong>Good for:</strong> a graduation film, an annual report or a new identity.</p>
+            <a class="ds-btn ds-btn--ink" href="/contact">Get a project quote <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+          <article class="ds-plan ds-plan--dark">
+            <span class="ds-num">02</span>
+            <h3 class="ds-h3">A campaign</h3>
+            <p>Planning and production for a launch, fundraising appeal or awareness campaign.</p>
+            <ul><li>Channels, content and a publishing plan</li><li>Review points before anything goes out</li><li>What you’ll measure, agreed up front</li></ul>
+            <p class="ds-plan-fit"><strong>Good for:</strong> an appeal, an event or a programme launch.</p>
+            <a class="ds-btn " href="/contact">Discuss a campaign <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
+          <article class="ds-plan">
+            <span class="ds-num">03</span>
+            <h3 class="ds-h3">Ongoing support</h3>
+            <p>A monthly scope for content planning, filming, design or publishing.</p>
+            <ul><li>Monthly deliverables and field visits</li><li>Agreed revisions and response times</li><li>One team that learns your work over time</li></ul>
+            <p class="ds-plan-fit"><strong>Good for:</strong> organisations that report or publish every month.</p>
+            <a class="ds-btn ds-btn--ink" href="/contact">Discuss regular support <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </article>
         </div>
       </div>
     </section>
+
+    <section class="ds-section" aria-labelledby="cost-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="cost-title" class="ds-h2">What affects the cost</h2>
+          <p class="ds-body">We quote each scope after a short call, so the price matches what you need to make.</p>
+        </div>
+        <ul class="ds-index ds-index--static" role="list">
+          <li><div class="ds-index-row"><span class="ds-num">01</span><h3 class="ds-h3">Days on location</h3><p>How many shoot days, where they are and how much travel is involved.</p></div></li>
+          <li><div class="ds-index-row"><span class="ds-num">02</span><h3 class="ds-h3">Number of outputs</h3><p>One film or several cut-downs, one report or a set of social assets and translations.</p></div></li>
+          <li><div class="ds-index-row"><span class="ds-num">03</span><h3 class="ds-h3">Timeline</h3><p>Tight deadlines need more people working at the same time.</p></div></li>
+          <li><div class="ds-index-row"><span class="ds-num">04</span><h3 class="ds-h3">Review rounds</h3><p>How many people sign off each stage and how many rounds of changes are included.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ds-band-outer">
+      <section class="ds-band" aria-labelledby="loc-title">
+        <div class="ds-wrap ds-split">
+          <div class="ds-stack">
+            <h2 id="loc-title" class="ds-h2">Working across locations?</h2>
+            <p class="ds-body">We can coordinate remotely and produce work in Rwanda. Tell us where the work needs to happen.</p>
+            <a class="ds-btn" href="/case-study">See the Hope Haven assignment <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+          <figure class="ds-media"><img src="photos/hope-haven-student-life.webp" alt="Hope Haven students and staff stand beside a RwandAir aircraft." loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+    </div>
+
+    <section class="ds-section" aria-labelledby="faq-title">
+      <div class="ds-wrap ds-faq-grid">
+        <h2 id="faq-title" class="ds-h2">Questions about scope and pricing</h2>
+        <div class="ds-faq">
+          <details><summary>How do you price a project?</summary><div class="ds-faq-a"><p>We agree the outputs, review dates and what the quote includes before production starts.</p></div></details>
+          <details><summary>What’s the minimum commitment?</summary><div class="ds-faq-a"><p>We agree the initial term before signing.</p></div></details>
+          <details><summary>Can we start with one project?</summary><div class="ds-faq-a"><p>Yes. Start with a film, report or campaign. If you need ongoing support later, we can agree a new scope.</p></div></details>
+          <details><summary>What should we agree before filming?</summary><div class="ds-faq-a"><p>Discuss consent, supervision and permission to share the finished work with the partner before booking the shoot.</p></div></details>
+          <details><summary>Can you work with an overseas team?</summary><div class="ds-faq-a"><p>Yes. We produced interviews, photographs and footage in Rwanda for Hope Haven’s US communications team.</p></div></details>
+        </div>
+      </div>
+    </section>
+
     <section class="hq-close" aria-labelledby="close-title">
       <div class="hq-wrap hq-close-grid">
         <h2 id="close-title" class="hq-display">Not sure which scope fits?</h2>
@@ -324,5 +311,9 @@
   </footer>
 
   <script src="script.js?v=r4"></script>
+<script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
+<script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
+<script defer src="/motion.js?v=ds2"></script>
 </body>
 </html>

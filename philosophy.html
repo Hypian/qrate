@@ -36,8 +36,10 @@
   <link rel="stylesheet" href="studio.css?v=r4">
   <link rel="stylesheet" href="site.css?v=r4">
   <link rel="stylesheet" href="/astryx.css?v=a1">
+<link rel="stylesheet" href="/ds.css?v=ds2">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
-<body class="studio-page page-philosophy bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
+<body class="studio-page ds-page page-philosophy bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
   <div id="progress"></div>
 
@@ -114,79 +116,89 @@
   </div>
 
   <main id="main-content" tabindex="-1" class="flex-grow -mt-20">
-<section class="hero-kraft editorial-hero">
-      <div class="editorial-wrap editorial-hero-grid hero-with-art">
-        <div>
-          <h1>How we <span class="hq-hl">work</span></h1>
-          <p>Check the facts, respect the people in the story and make things the client can keep using.</p>
-        </div>
-        <div class="hero-art">
-          <figure class="photo-frame hero-single">
-            <img src="photos/bts-4.webp" alt="Workers on a building site above the city." width="1400" height="933" loading="eager" decoding="async">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="hq-section hq-light" aria-labelledby="process-title">
-      <div class="hq-wrap">
-        <div class="hq-process-head">
-          <h2 id="process-title" class="hq-h2">How a project works</h2>
-          <p>Before recording or designing, we ask what happened, who can speak about it and which evidence can be shared.</p>
-        </div>
-        <ol class="hq-steps">
-          <li>
-            <span class="hq-step-num" aria-hidden="true">1</span>
-            <h3>Agree the brief</h3>
-            <p>Set the audience, outputs, budget and approval dates before booking a crew.</p>
-          </li>
-          <li>
-            <span class="hq-step-num" aria-hidden="true">2</span>
-            <h3>Make the work</h3>
-            <p>We plan the shoot or design, check the facts with your team and share a cut or draft for review.</p>
-          </li>
-          <li>
-            <span class="hq-step-num" aria-hidden="true">3</span>
-            <h3>Hand it over</h3>
-            <p>We deliver the files and versions agreed for the channels your team uses.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="hq-section hq-light hq-process" aria-labelledby="principles-title">
-      <div class="hq-wrap">
-        <div class="rule-head">
-          <h2 id="principles-title" class="hq-h2">Four decisions that shape the work</h2>
-        </div>
-        <dl class="rule-list">
-          <div><dt>Accuracy first</dt><dd>Check names, dates and figures with the people who own them.</dd></div>
-          <div><dt>Dignity is the brief</dt><dd>Let people choose what to share. Never ask someone to recreate distress for the camera.</dd></div>
-          <div><dt>Evidence over hype</dt><dd>Give the source and period behind a result. Leave out claims you cannot support.</dd></div>
-          <div><dt>Make work the client can reuse</dt><dd>Agree which files, templates and instructions the client needs at handover.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="hq-section hq-dark consent-section" id="filming" aria-labelledby="filming-title">
-      <div class="hq-wrap consent-grid">
-        <figure class="consent-photo">
-          <img src="photos/bts-3.webp" alt="Students gather around their teacher in a classroom." width="1400" height="933" loading="lazy" decoding="async">
-        </figure>
-        <div>
-          <h2 id="filming-title" class="hq-h2">Filming and consent</h2>
-          <dl class="rule-list rule-list-dark">
-            <div><dt>Explain how the material will be used</dt><dd>Discuss permission with the partner before filming. Explain who will see the work and give participants a way to ask questions or raise concerns.</dd></div>
-            <div><dt>Plan with the school</dt><dd>Agree parent or guardian permission and student supervision with the school before filming children.</dd></div>
-            <div><dt>Keep the meaning intact</dt><dd>Check quotes and figures. When editing, keep the context that gives a person’s words their meaning.</dd></div>
-          </dl>
-          <div class="hq-actions">
-            <a class="hq-link hq-link-light" href="/guides/photography-and-consent">Read the field consent checklist</a>
-            <a class="hq-link hq-link-light" href="mailto:comms@qrate.rw">Contact Qrate about an image</a>
+    <section class="hero-kraft ds-hero" aria-labelledby="how-title">
+      <div class="ds-wrap">
+        <div class="ds-hero-top">
+          <div class="ds-hero-copy">
+            <span class="ds-eyebrow">How we work</span>
+            <h1 id="how-title" class="ds-display">Check the facts. Respect the <span class="hq-hl">people.</span></h1>
+          </div>
+          <div class="ds-hero-side">
+            <p class="ds-lede">Check the facts, respect the people in the story and make things the client can keep using.</p>
+            <div class="ds-actions">
+              <a class="ds-btn" href="/contact">Start a project <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a class="ds-btn ds-btn--ghost" href="#filming">Filming and consent</a>
+            </div>
           </div>
         </div>
+        <figure class="ds-hero-media">
+          <img src="photos/bts-4.webp" alt="Workers on a building site above the city." width="1400" height="933" loading="eager" decoding="async">
+          <figcaption class="ds-caption">On location in Kigali</figcaption>
+        </figure>
       </div>
     </section>
+
+    <section class="ds-section" aria-labelledby="ask-title">
+      <div class="ds-wrap">
+        <h2 id="ask-title" class="visually-hidden">What we ask first</h2>
+        <p class="ds-statement">Before recording or designing, we ask what happened, who can speak about it and which evidence can be shared.</p>
+      </div>
+    </section>
+
+    <div class="ds-band-outer">
+      <section class="ds-band" aria-labelledby="process-title">
+        <div class="ds-wrap">
+          <div class="ds-head">
+            <h2 id="process-title" class="ds-h2">How a project works</h2>
+            <p class="ds-body">Three stages, with your approvals agreed at the start.</p>
+          </div>
+          <div class="ds-steps" role="list">
+            <span class="ds-steps-line" aria-hidden="true"><i></i></span>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">1</span><h3 class="ds-h3">Agree the brief</h3><p>Set the audience, outputs, budget and approval dates before booking a crew.</p></div>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">2</span><h3 class="ds-h3">Make the work</h3><p>We plan the shoot or design, check the facts with your team and share a cut or draft for review.</p></div>
+            <div class="ds-step" role="listitem"><span class="ds-step-dot">3</span><h3 class="ds-h3">Hand it over</h3><p>We deliver the files and versions agreed for the channels your team uses.</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="ds-section" aria-labelledby="principles-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="principles-title" class="ds-h2">Four decisions that shape the work</h2>
+          <p class="ds-body">They apply to every film, photograph, report and campaign we make.</p>
+        </div>
+        <ul class="ds-principles ds-principles--light" role="list">
+          <li><span class="ds-num">01</span><h3 class="ds-h3">Accuracy first</h3><p>Check names, dates and figures with the people who own them.</p></li>
+          <li><span class="ds-num">02</span><h3 class="ds-h3">Dignity is the brief</h3><p>Let people choose what to share. Never ask someone to recreate distress for the camera.</p></li>
+          <li><span class="ds-num">03</span><h3 class="ds-h3">Evidence over hype</h3><p>Give the source and period behind a result. Leave out claims you cannot support.</p></li>
+          <li><span class="ds-num">04</span><h3 class="ds-h3">Make work the client can reuse</h3><p>Agree which files, templates and instructions the client needs at handover.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ds-band-outer">
+      <section class="ds-band" id="filming" aria-labelledby="filming-title">
+        <div class="ds-wrap ds-split">
+          <div class="ds-stack">
+            <figure class="ds-media"><img src="photos/bts-3.webp" alt="Students gather around their teacher in a classroom." width="1400" height="933" loading="lazy" decoding="async"></figure>
+          </div>
+          <div class="ds-stack">
+            <h2 id="filming-title" class="ds-h2">Filming and consent</h2>
+            <ul class="ds-checks" role="list">
+              <li><div><strong>Explain how the material will be used</strong><span>Discuss permission with the partner before filming. Explain who will see the work and give participants a way to ask questions or raise concerns.</span></div></li>
+              <li><div><strong>Plan with the school</strong><span>Agree parent or guardian permission and student supervision with the school before filming children.</span></div></li>
+              <li><div><strong>Keep the meaning intact</strong><span>Check quotes and figures. When editing, keep the context that gives a person’s words their meaning.</span></div></li>
+            </ul>
+            <div class="ds-links" style="color:var(--paper)">
+              <a class="ds-link" href="/guides/photography-and-consent">Read the field consent checklist</a>
+              <a class="ds-link" href="mailto:comms@qrate.rw">Contact Qrate about an image</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
     <section class="hq-close" aria-labelledby="close-title">
       <div class="hq-wrap hq-close-grid">
         <h2 id="close-title" class="hq-display">Talk to us about your next project</h2>
@@ -284,5 +296,9 @@
   </footer>
 
   <script src="script.js?v=r4"></script>
+<script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
+<script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
+<script defer src="/motion.js?v=ds2"></script>
 </body>
 </html>

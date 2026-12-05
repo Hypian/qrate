@@ -61,8 +61,10 @@
 }
   </script>
   <link rel="stylesheet" href="/astryx.css?v=a1">
+<link rel="stylesheet" href="/ds.css?v=ds2">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
-<body class="studio-page page-work bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
+<body class="studio-page ds-page page-work bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
   <a class="skip-content" href="#main-content">Skip to content</a>
   <div id="progress"></div>
 
@@ -139,115 +141,131 @@
   </div>
 
   <main id="main-content" tabindex="-1" class="flex-grow -mt-20">
-<section class="hero-kraft work-hero" aria-labelledby="work-title">
-      <div class="hq-wrap work-hero-grid">
-        <div>
-          <h1 id="work-title">Selected <span class="hq-hl">work</span></h1>
-          <p class="hq-lede">Brand identities, publications, films and campaigns for schools, nonprofits and businesses.</p>
-          <nav class="work-filters" aria-label="Work categories">
-            <a href="#brand-design">Brand identity and design</a>
-            <a href="#selected-work">Film and publications</a>
-            <a href="#campaigns">Campaigns and social content</a>
-          </nav>
+    <section class="hero-kraft ds-hero" aria-labelledby="work-title">
+      <div class="ds-wrap">
+        <div class="ds-hero-top">
+          <div class="ds-hero-copy">
+            <span class="ds-eyebrow">Work</span>
+            <h1 id="work-title" class="ds-display">Selected <span class="hq-hl">work</span></h1>
+          </div>
+          <div class="ds-hero-side">
+            <p class="ds-lede">Brand identities, publications, films and campaigns for schools, nonprofits and businesses.</p>
+            <nav class="ds-actions" aria-label="Work categories">
+              <a class="ds-btn ds-btn--ghost" href="#brand-design">Brand and design</a>
+              <a class="ds-btn ds-btn--ghost" href="#selected-work">Film and publications</a>
+              <a class="ds-btn ds-btn--ghost" href="#campaigns">Campaigns</a>
+            </nav>
+          </div>
         </div>
-        <div class="work-hero-photos">
-          <figure><img src="photos/hero-5.webp" alt="Young women in matching T-shirts pose together for a portrait." width="1920" height="1280" decoding="async" fetchpriority="high"></figure>
-          <figure><img src="photos/bts-1.webp" alt="Graduates in gowns and green stoles celebrate together outdoors." width="1400" height="933" decoding="async"></figure>
-        </div>
+        <figure class="ds-hero-media">
+          <img src="photos/hero-5.webp" alt="Young women in matching T-shirts pose together for a portrait." width="1920" height="1280" decoding="async" fetchpriority="high" style="object-position:50% 35%">
+          <figcaption class="ds-caption">Campaign portraits, Kigali</figcaption>
+        </figure>
       </div>
     </section>
-    <section class="hq-section hq-light work-section" id="brand-design" aria-labelledby="design-title">
-      <div class="hq-wrap">
-        <header class="work-section-head">
-          <h2 id="design-title" class="hq-h2">Brand identity and design</h2>
-          <p>Identities and presentations that hold together across print and screen.</p>
-        </header>
-        <div class="work-grid work-grid-2">
-          <article class="work-card" id="starlight">
-            <div class="work-card-media"><img src="assets/starlight/pages/08.webp" alt="Starlight Africa’s logo on light, turquoise and dark backgrounds." width="1600" height="1227" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Starlight Africa · Brand identity</p>
-            <h3>A new look for Starlight Africa</h3>
-            <p class="work-card-copy">Four figures form the star in Starlight Africa’s logo. The brand guide shows how the mark, colours and type work together on banners, stationery and clothing.</p><div class="work-card-links">
-              <a class="hq-link" href="/starlight-africa">View the brand identity case study</a>
-              <a class="hq-link" href="/starlight-africa#brand-guide">Browse the brand guide</a>
-            </div>
-          </article>
-          <article class="work-card work-card-logo" id="soma-salama">
-            <div class="work-card-media"><img src="logos/soma-salama-on-white.svg" alt="Soma Salama logo" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Soma Salama · Presentation design</p>
-            <h3>Programme plans for 2027</h3>
-            <p class="work-card-copy">Presentation design for Soma Salama’s 2027 programme plans.</p>
-          </article>
+
+    <section class="ds-section" id="brand-design" aria-labelledby="design-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="design-title" class="ds-h2">Brand identity and design</h2>
+          <p class="ds-body">Identities and presentations that hold together across print and screen.</p>
         </div>
-      </div>
-    </section>
-    <section class="hq-section hq-light work-section work-section-rule" id="selected-work" aria-labelledby="film-title">
-      <div class="hq-wrap">
-        <header class="work-section-head">
-          <h2 id="film-title" class="hq-h2">Film and publications</h2>
-          <p>Documentaries, school films and printed records for families and supporters.</p>
-        </header>
-        <div class="work-grid work-grid-3">
-          <article class="work-card" id="hope-haven">
-            <div class="work-card-media"><img src="photos/hope-haven-graduation-film.webp" alt="A still from Hope Haven’s graduation documentary." width="900" height="506" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Hope Haven Rwanda · Film, photography and print</p>
-            <h3>Graduation on film and in print</h3>
-            <p class="work-card-copy">A graduation documentary, student portraits and a magazine for the school. Our Rwanda crew also recorded interviews and footage for Hope Haven’s US team.</p><div class="work-card-links">
-              <a class="hq-link" href="/case-study">Read the Hope Haven case study</a>
-              <a class="hq-link" href="https://www.youtube.com/watch?v=9lcjePonj7o">Watch the graduation documentary</a>
-              <a class="hq-link" href="https://heyzine.com/flip-book/5e792f1985.html#page/2">Open the Hope Haven magazine</a>
-              <a class="hq-link" href="https://www.youtube.com/watch?v=gngeV3EqVh4">Watch Flora’s Story</a>
+        <div class="ds-cards ds-cards--2">
+          <article class="ds-card" id="starlight">
+            <figure class="ds-media"><img src="assets/starlight/pages/08.webp" alt="Starlight Africa’s logo on light, turquoise and dark backgrounds." width="1600" height="1227" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Starlight Africa · Brand identity</span>
+              <h3 class="ds-h3">A new look for Starlight Africa</h3>
+              <p>Four figures form the star in Starlight Africa’s logo. The brand guide shows how the mark, colours and type work together on banners, stationery and clothing.</p>
+              <div class="ds-links"><a class="ds-link" href="/starlight-africa">View the brand identity case study</a><a class="ds-link" href="/starlight-africa#brand-guide">Browse the brand guide</a></div>
             </div>
           </article>
-          <article class="work-card" id="ntare">
-            <div class="work-card-media"><img src="photos/ntare-stem-film.webp" alt="Students in a STEM classroom at Ntare Louisenlund School, from the school’s film." width="1000" height="563" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Ntare Louisenlund School · Film</p>
-            <h3>Inside a STEM classroom</h3>
-            <p class="work-card-copy">A documentary following students and teachers through the STEM facilities at the boarding school in Bugesera.</p><div class="work-card-links">
-              <a class="hq-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the STEM film</a>
-            </div>
-          </article>
-          <article class="work-card work-card-logo" id="shine-on-rwanda">
-            <div class="work-card-media"><img src="logos/shine-on-on-white.svg" alt="Shine On Rwanda logo" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Let There Be Light International · Documentary</p>
-            <h3>Shine On Rwanda</h3>
-            <p class="work-card-copy">A short documentary about how families in Rwanda use solar lighting at home.</p><div class="work-card-links">
-              <a class="hq-link" href="https://www.youtube.com/watch?v=pVxM2QJ_dHY">Watch the mini-documentary</a>
+          <article class="ds-card" id="soma-salama">
+            <figure class="ds-media ds-media--logo"><img src="logos/soma-salama-on-white.svg" alt="Soma Salama logo" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Soma Salama · Presentation design</span>
+              <h3 class="ds-h3">Programme plans for 2027</h3>
+              <p>Presentation design for Soma Salama’s 2027 programme plans.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
-    <section class="hq-section hq-light work-section work-section-rule" id="campaigns" aria-labelledby="more-work-title">
-      <div class="hq-wrap">
-        <header class="work-section-head">
-          <h2 id="more-work-title" class="hq-h2">Campaigns and social content</h2>
-          <p>Appeals and social content that ask people to do one thing.</p>
-        </header>
-        <div class="work-grid work-grid-3">
-          <article class="work-card" id="idebate">
-            <div class="work-card-media"><img src="photos/home/idebate-young-speaker-800.webp" alt="A student stands and speaks while her classmates listen." width="800" height="533" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">iDebate Rwanda · Campaign communications</p>
-            <h3>Give a student a place at camp</h3>
-            <p class="work-card-copy">Campaign communications for Dreamers Academy and iDebate’s fundraising work.</p><div class="work-card-links">
-              <a class="hq-link" href="https://www.every.org/idebate-global-exchange-inc/f/help-more-young-people">View iDebate’s fundraising campaign</a>
+
+    <section class="ds-section" id="selected-work" aria-labelledby="film-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="film-title" class="ds-h2">Film and publications</h2>
+          <p class="ds-body">Documentaries, school films and printed records for families and supporters.</p>
+        </div>
+        <div class="ds-cards ds-cards--2">
+          <article class="ds-card ds-card--lead" id="hope-haven">
+            <figure class="ds-media"><img src="photos/hope-haven-graduation-film.webp" alt="A still from Hope Haven’s graduation documentary." width="900" height="506" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Hope Haven Rwanda · Film, photography and print</span>
+              <h3 class="ds-h3">Graduation on film and in print</h3>
+              <p>A graduation documentary, student portraits and a magazine for the school. Our Rwanda crew also recorded interviews and footage for Hope Haven’s US team.</p>
+              <div class="ds-links"><a class="ds-link" href="/case-study">Read the Hope Haven case study</a><a class="ds-link" href="https://www.youtube.com/watch?v=9lcjePonj7o">Watch the graduation documentary</a><a class="ds-link" href="https://heyzine.com/flip-book/5e792f1985.html#page/2">Open the Hope Haven magazine</a><a class="ds-link" href="https://www.youtube.com/watch?v=gngeV3EqVh4">Watch Flora’s Story</a></div>
             </div>
           </article>
-          <article class="work-card work-card-logo" id="new-vision">
-            <div class="work-card-media"><img src="logos/new-vision.svg" alt="New Vision Veterinary Hospital logo" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">New Vision Veterinary Hospital · Campaign design</p>
-            <h3>Pet care, explained</h3>
-            <p class="work-card-copy">Campaign design and short-form content for veterinary services and preventive pet care.</p>
+          <article class="ds-card" id="ntare">
+            <figure class="ds-media"><img src="photos/ntare-stem-film.webp" alt="Students in a STEM classroom at Ntare Louisenlund School, from the school’s film." width="1000" height="563" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Ntare Louisenlund School · Film</span>
+              <h3 class="ds-h3">Inside a STEM classroom</h3>
+              <p>A documentary following students and teachers through the STEM facilities at the boarding school in Bugesera.</p>
+              <div class="ds-links"><a class="ds-link" href="https://www.youtube.com/watch?v=dKBs8pl5pFM">Watch the STEM film</a></div>
+            </div>
           </article>
-          <article class="work-card work-card-logo" id="micon">
-            <div class="work-card-media"><img src="logos/micon-real-line.svg" alt="Micon Real Line logo" loading="lazy" decoding="async"></div>
-            <p class="work-card-client">Micon · Social content</p>
-            <h3>Social media on location</h3>
-            <p class="work-card-copy">Social media planning and on-location video production.</p>
+          <article class="ds-card" id="shine-on-rwanda">
+            <figure class="ds-media ds-media--logo"><img src="logos/shine-on-on-white.svg" alt="Shine On Rwanda logo" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Let There Be Light International · Documentary</span>
+              <h3 class="ds-h3">Shine On Rwanda</h3>
+              <p>A short documentary about how families in Rwanda use solar lighting at home.</p>
+              <div class="ds-links"><a class="ds-link" href="https://www.youtube.com/watch?v=pVxM2QJ_dHY">Watch the mini-documentary</a></div>
+            </div>
           </article>
         </div>
       </div>
     </section>
+
+    <section class="ds-section" id="campaigns" aria-labelledby="more-work-title">
+      <div class="ds-wrap">
+        <div class="ds-head">
+          <h2 id="more-work-title" class="ds-h2">Campaigns and social content</h2>
+          <p class="ds-body">Appeals and social content that ask people to do one thing.</p>
+        </div>
+        <div class="ds-cards">
+          <article class="ds-card" id="idebate">
+            <figure class="ds-media"><img src="photos/home/idebate-young-speaker-800.webp" alt="A student stands and speaks while her classmates listen." width="800" height="533" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">iDebate Rwanda · Campaign communications</span>
+              <h3 class="ds-h3">Give a student a place at camp</h3>
+              <p>Campaign communications for Dreamers Academy and iDebate’s fundraising work.</p>
+              <div class="ds-links"><a class="ds-link" href="https://www.every.org/idebate-global-exchange-inc/f/help-more-young-people">View iDebate’s fundraising campaign</a></div>
+            </div>
+          </article>
+          <article class="ds-card" id="new-vision">
+            <figure class="ds-media ds-media--logo"><img src="logos/new-vision.svg" alt="New Vision Veterinary Hospital logo" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">New Vision Veterinary Hospital · Campaign design</span>
+              <h3 class="ds-h3">Pet care, explained</h3>
+              <p>Campaign design and short-form content for veterinary services and preventive pet care.</p>
+            </div>
+          </article>
+          <article class="ds-card" id="micon">
+            <figure class="ds-media ds-media--logo"><img src="logos/micon-real-line.svg" alt="Micon Real Line logo" loading="lazy" decoding="async"></figure>
+            <div class="ds-card-body">
+              <span class="ds-tag">Micon · Social content</span>
+              <h3 class="ds-h3">Social media on location</h3>
+              <p>Social media planning and on-location video production.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="hq-close" aria-labelledby="close-title">
       <div class="hq-wrap hq-close-grid">
         <h2 id="close-title" class="hq-display">What are you working on?</h2>
@@ -345,6 +363,10 @@
   </footer>
 
   <script src="script.js?v=r4"></script>
+<script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
+<script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
+<script defer src="/motion.js?v=ds2"></script>
 </body>
 </html>
 
