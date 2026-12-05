@@ -68,3 +68,7 @@
 }
 @media(prefers-reduced-motion:reduce){.qr-track{scroll-behavior:auto!important}}
 .qr-controls [data-autoplay]{font-size:13px;font-weight:700;width:auto;min-width:64px;padding-inline:12px;border-radius:22px}
+
+/* Contrast fixes: story heading on Impact Night, dark label on the orange hero CTA (matches header "Start a project") */
+.qr-story h2{color:#FAF7F5}
+.btn-consultation-flip .flip-default .flip-label,.btn-consultation-flip.is-animated .flip-default .flip-label{color:#09131F}
