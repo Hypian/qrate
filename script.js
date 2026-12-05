@@ -254,8 +254,49 @@ document.addEventListener('DOMContentLoaded', () => {
   // 5. Contact Form EmailJS Handling
   const contactForm = document.querySelector('[data-contact-form]');
   if (contactForm) {
+    contactForm.addEventListener('input', (e) => {
+      const field = e.target;
+      if (field.getAttribute('aria-invalid') === 'true' && field.value.trim() !== '' && field.checkValidity()) {
+        field.removeAttribute('aria-invalid');
+        field.removeAttribute('aria-describedby');
+        document.getElementById(field.id + '-error')?.remove();
+      }
+    });
     contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+
+      // Field validation with inline messages
+      const fieldMessages = {
+        name: 'Please enter your name.',
+        email: 'Please enter an email address, like name@example.org.',
+        message: 'Please tell us a little about the project.'
+      };
+      let firstInvalid = null;
+      contactForm.querySelectorAll('[required]').forEach((field) => {
+        const errorId = field.id + '-error';
+        let error = document.getElementById(errorId);
+        const valid = field.value.trim() !== '' && field.checkValidity();
+        if (valid) {
+          field.removeAttribute('aria-invalid');
+        field.removeAttribute('aria-describedby');
+          if (error) error.remove();
+          return;
+        }
+        if (!error) {
+          error = document.createElement('p');
+          error.id = errorId;
+          error.className = 'field-error';
+          field.closest('.halo-input-shell').insertAdjacentElement('afterend', error);
+        }
+        error.textContent = fieldMessages[field.id] || 'Please fill in this field.';
+        field.setAttribute('aria-invalid', 'true');
+        field.setAttribute('aria-describedby', errorId);
+        if (!firstInvalid) firstInvalid = field;
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
 
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const statusBox = document.getElementById('formStatus');
