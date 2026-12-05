@@ -155,7 +155,7 @@
 
   /* ---------- 5. Groups: cards, rows, list items rise in sequence ---------- */
   const groupSel = [
-    '.ds-cards', '.ds-index', '.ds-facts', '.ds-checks', '.ds-faq', '.ds-chips',
+    '.ds-cards', '.ds-index', '.ds-facts', '.ds-checks', '.ds-faq', '.ds-chips', '.ds-plans', '.ds-principles',
     '.hq-steps', '.hq-process-list', '.qrate-team-grid', '.services-featured', '.rule-list', '.editorial-rows',
     '.editorial-faq', '.work-grid', '.resource-grid', '.plans-grid', '.scope-grid', '.guide-grid', '.philosophy-grid',
   ].join(',');
