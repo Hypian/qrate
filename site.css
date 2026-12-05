@@ -17,6 +17,7 @@
   --font-serif: var(--display);
   --font-display: var(--display);
   --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --space-section: clamp(4.5rem, 9vw, 8.5rem);
 }
 
 /* ---------- Orange controls carry dark text (white on orange is 2.8:1) ---------- */
@@ -101,6 +102,136 @@
 /* Contact form status icons (inline SVG instead of an icon font) */
 .form-status-icon svg { width: 1.25rem; height: 1.25rem; display: block; }
 
+
+/* ---------- Shared system from the homepage ---------- */
+.hq-wrap { width: min(1320px, calc(100% - clamp(2.5rem, 8vw, 8rem))); margin-inline: auto; }
+.hq-section { padding-block: var(--space-section); }
+.hq-light { background: var(--white); color: var(--night); }
+.hq-dark { background: var(--night); color: var(--white); }
+
+/* Type */
+.hq-display {
+  font-family: var(--display);
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 5.6vw, 5.6rem);
+  line-height: .98;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.hq-h2 {
+  font-family: var(--display);
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.4vw, 4.1rem);
+  line-height: 1;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+.hq-hl { color: var(--yellow); }
+.hq-light .hq-hl { color: var(--night); box-shadow: inset 0 -.18em 0 var(--yellow); }
+.hq-lede { font-size: clamp(1.05rem, 1.45vw, 1.3rem); line-height: 1.55; max-width: 38ch; color: var(--on-night-muted); }
+
+/* Actions */
+.hq-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2rem; }
+.hq-btn {
+  display: inline-flex; align-items: center; gap: .6rem;
+  min-height: 3.25rem; padding: .85rem 1.5rem;
+  border-radius: 999px; font: 600 1rem/1.2 var(--body); text-decoration: none;
+  transition: transform .4s var(--ease-out), background-color .25s, box-shadow .4s var(--ease-out);
+}
+.hq-btn svg { width: 1.1rem; height: 1.1rem; transition: transform .4s var(--ease-out); }
+.hq-btn:hover svg { transform: translateX(3px); }
+.hq-btn:active { transform: translateY(1px); }
+.hq-btn-primary { background: var(--orange); color: var(--night); box-shadow: 0 10px 28px -12px rgba(255, 107, 53, .7); }
+.hq-btn-primary:hover { background: var(--yellow); box-shadow: 0 12px 30px -12px rgba(254, 220, 80, .6); }
+.hq-btn-dark { background: var(--night); color: var(--white); box-shadow: 0 12px 28px -14px rgba(9, 19, 31, .8); }
+.hq-btn-dark:hover { background: var(--night-2); }
+.hq-link {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  font: 600 1rem/1.3 var(--body); color: var(--night); text-decoration: underline;
+  text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: .4em;
+  transition: text-decoration-color .2s, color .2s;
+}
+.hq-link:hover { text-decoration-color: currentColor; }
+.hq-link-light { color: var(--white); }
+.hq-link-ink { color: var(--night); text-decoration-color: var(--night); }
+.hq-link-ink:hover { text-decoration-thickness: 3px; }
+
+/* 5. Process */
+.hq-process { padding-top: 0; }
+.hq-process .hq-wrap { border-top: 1px solid var(--rule-light); padding-top: var(--space-section); }
+.hq-process-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: end; }
+.hq-process-head p { font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.55; color: var(--slate); max-width: 38ch; }
+.hq-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: clamp(2.5rem, 5vw, 4rem) !important; counter-reset: none; }
+.hq-steps li { position: relative; padding-top: 1.5rem; border-top: 2px solid var(--night); }
+.hq-step-num { display: block; font: 700 clamp(3rem, 5vw, 4.5rem)/1 var(--display); letter-spacing: -.04em; color: var(--orange); -webkit-text-stroke: 0; }
+.hq-steps h3 { font: 700 1.5rem/1.15 var(--display); letter-spacing: -.02em; margin-top: 1rem !important; }
+.hq-steps p { font-size: 1.0625rem; line-height: 1.55; color: var(--slate); margin-top: .6rem !important; max-width: 34ch; }
+
+/* 6. Close: Action Orange owns the region */
+.hq-close { background: var(--orange); color: var(--night); padding-block: clamp(4.5rem, 9vw, 8rem); }
+.hq-close-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+.hq-close .hq-display { max-width: 13ch; }
+.hq-close p { font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.55; color: var(--night); max-width: 36ch; }
+.hq-close .hq-actions { margin-top: 1.75rem; }
+.hq-close :focus-visible { outline-color: var(--night); }
+.hq-close h2, .hq-close p { margin: 0; }
+.hq-close .hq-display { color: var(--night); }
+.hq-close-copy > .hq-actions:first-child { margin-top: 0; }
+.hq-steps h3 { margin-bottom: 0; }
+
+@media (max-width: 960px) {
+  .hq-close-grid, .hq-process-head { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .hq-display { font-size: clamp(2.45rem, 10.5vw, 3.2rem); letter-spacing: -.03em; }
+  .hq-h2 { font-size: clamp(2.1rem, 9vw, 2.6rem); }
+  .hq-actions { gap: .75rem 1.5rem; }
+  .hq-btn { width: 100%; justify-content: center; }
+  .hq-steps { grid-template-columns: 1fr; gap: 2.25rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   .cookie-banner { transition: none; }
+  .hq-btn, .hq-btn svg { transition: none; }
 }
+
+/* ---------- Inner pages use the homepage's type ---------- */
+.studio-page:not(.page-index) main :is(h1, h2, h3, h4) {
+  font-family: var(--display); font-optical-sizing: auto; font-weight: 700; font-style: normal; text-wrap: balance;
+}
+.studio-page:not(.page-index) main h1 {
+  font-size: clamp(2.6rem, 5.6vw, 5.6rem); line-height: .98; letter-spacing: -.035em; max-width: 14ch;
+}
+.studio-page:not(.page-index) main h2 {
+  font-size: clamp(2.1rem, 4.4vw, 4.1rem); line-height: 1; letter-spacing: -.03em;
+}
+.studio-page:not(.page-index) main h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.12; letter-spacing: -.02em; }
+.studio-page:not(.page-index) main :is(h1, h2, h3) em { font-style: normal; font-family: inherit; font-weight: inherit; letter-spacing: inherit; }
+/* One accent word in Hope Yellow, as on the homepage */
+.studio-page main .hq-hl { color: var(--yellow); }
+.studio-page main .hq-light .hq-hl, .studio-page main .editorial-section:not(.hero-kraft) .hq-hl { color: var(--night); box-shadow: inset 0 -.18em 0 var(--yellow); }
+.studio-page:not(.page-index) main .hq-close h2 { font-size: clamp(2.6rem, 5.6vw, 5.6rem); line-height: .98; letter-spacing: -.035em; max-width: 13ch; }
+.studio-page:not(.page-index) main .hq-close p { font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.55; color: var(--night); max-width: 36ch; }
+.studio-page:not(.page-index) main p { font-family: var(--body); }
+.studio-page .editorial-section p { color: inherit; }
+/* Text links share the homepage underline */
+.studio-page .editorial-link { text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: .4em; min-height: 2.75rem; display: inline-flex; align-items: center; }
+/* The light pill becomes the homepage's orange primary button */
+.studio-page .qrate-project-link,
+.studio-page .starlight-intro .qrate-project-link { background: var(--orange); color: var(--night); min-height: 3.25rem; padding: .85rem 1.5rem; border-radius: 999px; font: 600 1rem/1.2 var(--body); }
+.studio-page .qrate-project-link:hover { background: var(--yellow); color: var(--night); }
+/* No labels above headings */
+.qrate-feature-label, .qrate-work-type { display: none !important; }
+/* No coloured side or top stripes */
+.studio-page .guide-dialog { border-inline-start: 0; }
+.studio-page .contact-panel { border-top: 0; }
+.checklist-preview { box-shadow: none; }
+
+@media (max-width: 640px) {
+  .studio-page:not(.page-index) main h1 { font-size: clamp(2.45rem, 10.5vw, 3.2rem); letter-spacing: -.03em; }
+  .studio-page:not(.page-index) main h2 { font-size: clamp(2rem, 8.5vw, 2.6rem); }
+  .studio-page:not(.page-index) main .hq-close h2 { font-size: clamp(2.45rem, 10.5vw, 3.2rem); }
+}
+/* Inner pages: the closing band lines up with the page's content column */
+.studio-page:not(.page-index) .hq-close .hq-wrap { width: min(calc(100% - 2 * clamp(1.15rem, 5vw, 5rem)), 79rem); }
