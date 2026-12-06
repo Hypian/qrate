@@ -70,10 +70,10 @@
   }
 }
   </script>
-  <link rel="stylesheet" href="home.css?v=r4">
+  <link rel="stylesheet" href="home.css?v=r5">
   <link rel="preload" as="image" href="photos/home/hero-4-1000.webp" type="image/webp">
-  <link rel="stylesheet" href="/astryx.css?v=a1">
-<link rel="stylesheet" href="/ds.css?v=ds2">
+  <link rel="stylesheet" href="/astryx.css?v=a2">
+<link rel="stylesheet" href="/ds.css?v=ds3">
 <link rel="stylesheet" href="/nav.css?v=n1">
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
@@ -283,13 +283,7 @@
           </div>
         </header>
         <div class="wm-gallery" data-work-gallery>
-          <div class="wm-controls" role="group" aria-label="Project controls" hidden>
-            <button type="button" class="wm-play" data-autoplay>Pause</button>
-            <span class="wm-count" aria-live="polite"><b>01</b> / 04</span>
-            <button type="button" data-prev aria-label="Previous project"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
-            <button type="button" data-next aria-label="Next project"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
-          </div>
-          <div class="wm-track" tabindex="0" role="region" aria-label="Selected Qrate projects. Use the left and right arrow keys to move between them.">
+          <div class="wm-track" tabindex="0" role="region" aria-label="Selected Qrate projects. Swipe, drag or use the left and right arrow keys to move between them.">
             <article class="wm-card">
               <img class="wm-img" src="assets/starlight/pages/02.webp" alt="A student holds a notebook beside the Starlight Africa logo." width="1600" height="1227" loading="lazy" decoding="async" style="object-position:100% center;transform-origin:100% 40%;--z:1.32">
               <span class="wm-num" aria-hidden="true">01</span>
@@ -345,30 +339,45 @@
       </div>
     </section>
 
-    <!-- 5. Process: three steps on one line -->
-    <section class="hq-section hq-light hq-process" id="how-it-works-title" aria-labelledby="process-title">
-      <div class="hq-wrap">
-        <div class="hq-process-head">
-          <h2 id="process-title" class="hq-h2">How a project works</h2>
-          <p>Agree what the work needs to do, who approves it and where it will be used.</p>
+    <!-- 5. Process: dark band, three steps joined by a line -->
+    <section class="hp-process" id="how-it-works-title" aria-labelledby="process-title">
+      <div class="ds-band hp-band">
+        <div class="hq-wrap">
+          <div class="hp-head">
+            <h2 id="process-title" class="hq-h2">How a project <span class="hq-hl">works</span></h2>
+            <div>
+              <p>Agree what the work needs to do, who approves it and where it will be used.</p>
+              <a class="hp-more" href="/philosophy">See how we work <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </div>
+          <ol class="ds-steps hp-steps">
+            <li class="ds-steps-line" aria-hidden="true"><i></i></li>
+          <li class="hp-step">
+            <span class="ds-step-dot" aria-hidden="true">01</span>
+            <div class="hp-step-card">
+              <span class="hp-step-big" aria-hidden="true">01</span>
+              <h3>Agree the brief</h3>
+              <p>Set the audience, outputs, budget and approval dates before booking a crew.</p>
+            </div>
+          </li>
+          <li class="hp-step">
+            <span class="ds-step-dot" aria-hidden="true">02</span>
+            <div class="hp-step-card">
+              <span class="hp-step-big" aria-hidden="true">02</span>
+              <h3>Make the work</h3>
+              <p>We plan the shoot or design, check the facts with your team and share a cut or draft for review.</p>
+            </div>
+          </li>
+          <li class="hp-step">
+            <span class="ds-step-dot" aria-hidden="true">03</span>
+            <div class="hp-step-card">
+              <span class="hp-step-big" aria-hidden="true">03</span>
+              <h3>Hand it over</h3>
+              <p>We deliver the files and versions agreed for the channels your team uses.</p>
+            </div>
+          </li>
+          </ol>
         </div>
-        <ol class="hq-steps">
-          <li>
-            <span class="hq-step-num" aria-hidden="true">1</span>
-            <h3>Agree the brief</h3>
-            <p>Set the audience, outputs, budget and approval dates before booking a crew.</p>
-          </li>
-          <li>
-            <span class="hq-step-num" aria-hidden="true">2</span>
-            <h3>Make the work</h3>
-            <p>We plan the shoot or design, check the facts with your team and share a cut or draft for review.</p>
-          </li>
-          <li>
-            <span class="hq-step-num" aria-hidden="true">3</span>
-            <h3>Hand it over</h3>
-            <p>We deliver the files and versions agreed for the channels your team uses.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
@@ -473,7 +482,7 @@
   <script src="/nav.js?v=n1" defer></script>
   <script defer src="client-marquee.js?v=a69dd7ae238b"></script>
   <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
-  <script defer src="work-gallery.js?v=wm-2"></script>
+  <script defer src="work-gallery.js?v=wm-3"></script>
   <script defer src="home.js?v=redesign-1"></script>
 <script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
 <script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
