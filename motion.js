@@ -224,34 +224,46 @@
     });
   });
 
-  /* ---------- 11. Index list: floating preview follows the pointer ---------- */
+  /* ---------- 11. Index list: a small preview slides between rows, in its own column ---------- */
   if (finePointer) {
     $$('.ds-index[data-preview]').forEach((list) => {
+      const rows = $$('.ds-index-row[data-img]', list);
+      if (!rows.length || !rows[0].querySelector('.ds-index-slot')) return;
       const preview = document.createElement('div');
       preview.className = 'ds-preview';
       preview.setAttribute('aria-hidden', 'true');
-      const imgs = $$('.ds-index-row[data-img]', list).map((row) => {
+      const imgs = rows.map((row) => {
         const img = new Image();
         img.src = row.dataset.img; img.alt = ''; img.decoding = 'async';
         preview.appendChild(img);
         return [row, img];
       });
-      document.body.appendChild(preview);
-      const xTo = gsap.quickTo(preview, 'x', { duration: 0.55, ease: 'power3' });
-      const yTo = gsap.quickTo(preview, 'y', { duration: 0.55, ease: 'power3' });
+      list.appendChild(preview);
+      const yTo = gsap.quickTo(preview, 'y', { duration: 0.6, ease: 'power3' });
+      const xTo = gsap.quickTo(preview, 'x', { duration: 0.8, ease: 'power3' });
       const rTo = gsap.quickTo(preview, 'rotation', { duration: 0.8, ease: 'power3' });
-      let lastX = 0;
-      list.addEventListener('pointermove', (e) => {
-        xTo(e.clientX + 40); yTo(e.clientY); rTo(gsap.utils.clamp(-8, 8, (e.clientX - lastX) * 0.6)); lastX = e.clientX;
-      });
+      let baseX = 0, shown = false;
+      const place = (row) => {
+        const L = list.getBoundingClientRect(), S = row.querySelector('.ds-index-slot').getBoundingClientRect(), R = row.getBoundingClientRect();
+        baseX = S.left - L.left + (S.width - preview.offsetWidth) / 2;
+        return R.top - L.top + (R.height - preview.offsetHeight) / 2;
+      };
       imgs.forEach(([row, img]) => {
-        row.addEventListener('pointerenter', (e) => {
+        row.addEventListener('pointerenter', () => {
+          if (getComputedStyle(preview).display === 'none') return;
           imgs.forEach(([, i]) => i.classList.toggle('is-on', i === img));
-          gsap.set(preview, { x: e.clientX + 40, y: e.clientY });
-          gsap.to(preview, { autoAlpha: 1, scale: 1, duration: 0.45, ease: 'power3.out' });
+          const y = place(row);
+          if (!shown) { gsap.set(preview, { x: baseX, y }); gsap.to(preview, { autoAlpha: 1, scale: 1, duration: 0.4, ease: 'power3.out' }); shown = true; }
+          else yTo(y);
+        });
+        // A little life: it leans toward the pointer without leaving its column
+        row.addEventListener('pointermove', (e) => {
+          const R = row.getBoundingClientRect();
+          const dx = gsap.utils.clamp(-1, 1, (e.clientX - (R.left + R.width / 2)) / (R.width / 2));
+          xTo(baseX + dx * 14); rTo(dx * 4);
         });
       });
-      list.addEventListener('pointerleave', () => gsap.to(preview, { autoAlpha: 0, scale: 0.6, duration: 0.35, ease: 'power2.in' }));
+      list.addEventListener('pointerleave', () => { shown = false; rTo(0); gsap.to(preview, { autoAlpha: 0, scale: 0.85, duration: 0.3, ease: 'power2.in' }); });
     });
 
     /* ---------- 12. Magnetic buttons ---------- */
