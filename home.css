@@ -226,7 +226,48 @@
   .wm-body { padding: 1.25rem 1.15rem 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wm-card, .wm-img, .wm-link svg, .wm-progress span { transition: none; }
+  .wm-card, .wm-img, .wm-link svg, .wm-progress span, .hp-step-card { transition: none; }
   .wm-card:hover, .wm-ready .wm-card:not(.is-active), .wm-ready .wm-card.is-before { transform: none; }
   .wm-img { transform: scale(calc(var(--z, 1.12) - .12)); }
+}
+
+/* Carousel without buttons: drag with a mouse, swipe on touch */
+.wm-track { cursor: grab; }
+.wm-track.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+.wm-track.is-dragging .wm-card { pointer-events: none; }
+.wm-img { -webkit-user-drag: none; user-select: none; }
+.page-index main .qr-work { padding-bottom: clamp(2rem, 4vw, 3.5rem); }
+.qr-work .hq-all { margin-top: 1.75rem; }
+
+/* 5. How a project works: dark inset band, steps joined by a drawn line */
+.hp-process { padding: 0 clamp(.5rem, 1.4vw, 1.25rem); background: var(--white); }
+.hp-band { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.hp-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2rem 4rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.hp-head .hq-h2 { color: var(--white); margin: 0; }
+.hp-head .hq-hl { color: var(--yellow); box-shadow: none; }
+.hp-head p { margin: 0 !important; font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.55; color: #c9ced6; max-width: 38ch; }
+.hp-more { display: inline-flex; align-items: center; gap: .45rem; margin-top: 1.1rem; font: 600 1rem/1.2 var(--body); color: var(--yellow) !important; text-decoration: none !important; }
+.hp-more svg { width: 1rem; height: 1rem; transition: transform .3s; }
+.hp-more:hover svg { transform: translateX(4px); }
+.hp-steps .ds-steps-line { top: 1.75rem; }
+.hp-step { list-style: none; position: relative; display: grid; grid-template-rows: auto 1fr; gap: 1.25rem; }
+.hp-step .ds-step-dot { margin: 0; font-variant-numeric: tabular-nums; }
+.hp-step-card {
+  position: relative; overflow: hidden; height: 100%;
+  padding: clamp(1.5rem, 2.4vw, 2.1rem); border-radius: 20px;
+  background: #101d2c; border: 1px solid rgba(250, 247, 245, .08);
+  transition: transform .5s var(--ease-out, cubic-bezier(.2, .8, .2, 1)), border-color .3s, background-color .3s;
+}
+.hp-step-big { position: absolute; right: -.08em; bottom: -.32em; font: 700 clamp(6rem, 11vw, 9.5rem)/1 var(--body); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1.5px rgba(254, 220, 80, .28); pointer-events: none; }
+.hp-step-card h3 { position: relative; margin: 0 !important; font: 600 clamp(1.35rem, 1.9vw, 1.65rem)/1.15 var(--body); letter-spacing: -.02em; color: var(--white); }
+.hp-step-card p { position: relative; margin: .7rem 0 0 !important; font: 400 1rem/1.6 var(--body); color: #c9ced6; max-width: 30ch; padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+@media (hover: hover) {
+  .hp-step-card:hover { transform: translateY(-6px); border-color: rgba(255, 107, 53, .55); background: #132336; }
+}
+@media (max-width: 960px) {
+  .hp-head { grid-template-columns: 1fr; }
+  .hp-steps .ds-steps-line { left: 1.75rem; top: 0; }
+  .hp-step { grid-template-columns: 3.5rem minmax(0, 1fr); grid-template-rows: auto; column-gap: 1rem; }
+  .hp-step .ds-step-dot { grid-row: auto; }
+  .hp-step-card p { padding-bottom: 1.5rem; }
 }
