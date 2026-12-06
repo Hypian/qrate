@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>Communications resources | Qrate</title>
-  <meta name="description" content="Short guides on donor updates, programme reporting, interviews and photo consent."/>
+  <meta name="description" content="A free nonprofit starter workbook, plus short guides on donor updates, programme reporting, interviews and photo consent."/>
 
   <meta name="author" content="Qrate Creative Communications"/>
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
@@ -23,12 +23,12 @@
   <meta property="og:url" content="https://www.qrate.rw/resources"/>
   <meta property="og:site_name" content="Qrate Creative Communications"/>
   <meta property="og:title" content="Communications resources | Qrate"/>
-  <meta property="og:description" content="Short guides on donor updates, programme reporting, interviews and photo consent."/>
+  <meta property="og:description" content="A free nonprofit starter workbook, plus short guides on donor updates, programme reporting, interviews and photo consent."/>
   <meta property="og:image" content="https://www.qrate.rw/og-image.jpg"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:url" content="https://www.qrate.rw/resources"/>
   <meta name="twitter:title" content="Communications resources | Qrate"/>
-  <meta name="twitter:description" content="Short guides on donor updates, programme reporting, interviews and photo consent."/>
+  <meta name="twitter:description" content="A free nonprofit starter workbook, plus short guides on donor updates, programme reporting, interviews and photo consent."/>
   <meta name="twitter:image" content="https://www.qrate.rw/og-image.jpg"/>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="styles.css?v=r4"/>
@@ -45,6 +45,7 @@
   <link rel="stylesheet" href="/astryx.css?v=a1">
 <link rel="stylesheet" href="/ds.css?v=ds3">
 <link rel="stylesheet" href="/nav.css?v=n1">
+<link rel="stylesheet" href="/workbook.css?v=w1">
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m-pre");setTimeout(function(){document.documentElement.classList.remove("m-pre")},2500)}</script>
 </head>
 <body class="studio-page page-resources bg-background text-on-surface font-body-base antialiased min-h-screen flex flex-col pt-20">
@@ -160,6 +161,65 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="wb-feature" id="starter-workbook" aria-labelledby="wb-title">
+      <div class="editorial-wrap">
+        <div class="wb-card">
+          <div class="wb-intro">
+            <p class="wb-eyebrow">Free workbook</p>
+            <h2 id="wb-title">Nonprofit starter library</h2>
+            <p class="wb-lede">Five short guides for small nonprofit teams, each with a worked example and a table you can fill in. Start with your first fundraiser and finish with a one-minute film you can shoot on a phone.</p>
+            <p class="wb-meta">16 pages &middot; PDF and editable Word</p>
+          </div>
+
+          <div class="wb-covers" aria-hidden="true">
+            <img src="/assets/workbook/donor-toolkit.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+            <img src="/assets/workbook/giving-tuesday.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+            <img src="/assets/workbook/first-fundraiser.webp" alt="" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+
+          <div class="wb-form-wrap">
+            <form class="wb-form" data-workbook-form novalidate>
+              <p class="wb-form-title">Add your details and the download opens straight away.</p>
+              <div class="wb-field">
+                <label for="wb-name">Your name</label>
+                <input id="wb-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="wb-field">
+                <label for="wb-email">Email address</label>
+                <input id="wb-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              </div>
+              <div class="wb-field">
+                <label for="wb-org">Organisation <span>(optional)</span></label>
+                <input id="wb-org" name="organization" type="text" autocomplete="organization">
+              </div>
+              <button class="hq-btn hq-btn-primary wb-submit" type="submit">Get the workbook
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+              </button>
+              <p class="wb-note">We use these details to learn who the workbook helps, and we may email you once to ask how it went. We never share them. See our <a href="/privacy">privacy notice</a>.</p>
+            </form>
+
+            <div class="wb-unlocked" data-workbook-unlocked hidden tabindex="-1">
+              <p class="wb-form-title" data-workbook-thanks>Your workbook is ready.</p>
+              <div class="wb-downloads">
+                <a class="hq-btn hq-btn-primary" href="/downloads/qrate-nonprofit-starter-workbook.pdf" download data-workbook-file="pdf">Download the PDF
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+                </a>
+                <a class="wb-alt" href="/downloads/qrate-nonprofit-starter-workbook.docx" download data-workbook-file="docx">Editable Word version <span>(5 MB)</span></a>
+              </div>
+              <p class="wb-note">Type straight into the tables in the Word version. The reading club and its figures are examples: swap in your own.</p>
+            </div>
+          </div>
+
+          <ol class="wb-guides">
+            <li><span>01</span><strong>Your first fundraiser</strong><em>Cost the work and make the first ten asks.</em></li>
+            <li><span>02</span><strong>GivingTuesday for a small team</strong><em>A four-week campaign run by two people.</em></li>
+            <li><span>03</span><strong>The donor toolkit</strong><em>Pick your contact list, mailing tool and channel.</em></li>
+            <li><span>04</span><strong>Words for donors</strong><em>The appeal, the thank-you and the update.</em></li>
+            <li><span>05</span><strong>Script a one-minute film</strong><em>Match narration to pictures and test it with the sound off.</em></li>
+          </ol>
         </div>
       </div>
     </section>
@@ -345,6 +405,15 @@
 
   <script src="script.js?v=r4"></script>
   <script src="/nav.js?v=n1" defer></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script>
+    window.qrateEmailJs = {
+      publicKey: '2NOszPePvv_fItVmV',
+      serviceId: 'Babu',
+      templateId: 'template_oog0e2p'
+    };
+  </script>
+  <script src="/workbook.js?v=w1" defer></script>
 <script defer src="/vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="/vendor/ScrollTrigger.min.js?v=3.15.1"></script>
 <script defer src="/vendor/lenis.min.js?v=1.3.30"></script>
