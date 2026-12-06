@@ -271,3 +271,10 @@
   .hp-step .ds-step-dot { grid-row: auto; }
   .hp-step-card p { padding-bottom: 1.5rem; }
 }
+
+/* Hero: the highlighted audience rotates (behaviour in home.js) */
+.hq-rot { display: grid; width: 16ch; max-width: calc(100vw - 2.5rem); }
+.hq-rot-w { grid-area: 1 / 1; align-self: start; text-wrap: wrap; }
+.hq-rot-w:not(.is-on) { visibility: hidden; }
+.hq-rot-word { display: inline-block; white-space: nowrap; }
+.hq-rot-ch { display: inline-block; will-change: transform, opacity, filter; }
