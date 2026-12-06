@@ -49,7 +49,7 @@
   /* ---------- Word splitting (keeps inline elements like .hq-hl) ---------- */
   const splitWords = (el) => {
     if (el.dataset.splitDone) return $$('.ds-split-word', el);
-    const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const label = el.dataset.label || el.textContent.replace(/\s+/g, ' ').trim();
     const walk = (node) => {
       [...node.childNodes].forEach((child) => {
         if (child.nodeType === 3) {
@@ -69,6 +69,8 @@
             frag.appendChild(outer);
           });
           child.replaceWith(frag);
+        } else if (child.nodeType === 1 && (child.hasAttribute('data-no-split') || child.classList.contains('sr-only'))) {
+          // left whole: it animates itself (homepage rotating word)
         } else if (child.nodeType === 1 && !/^(BR|SVG|IMG)$/.test(child.tagName)) {
           walk(child);
         }
