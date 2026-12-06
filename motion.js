@@ -115,7 +115,7 @@
 
   /* ---------- 2. Section headings: words rise in ---------- */
   claim($$('main section:not(:first-child) :is(h2, .ds-statement)')).forEach((h) => {
-    if (h.closest('[data-no-motion], .qr-track, dialog')) return;
+    if (h.closest('[data-no-motion], .qr-track, .wm-track, dialog')) return;
     if (h.classList.contains('ds-statement')) return; // handled by scrub below
     const words = splitWords(h);
     gsap.from(words, {
@@ -138,7 +138,7 @@
     '.ds-media', '.qr-story-photo', '.hq-film', '.about-story-photo', '.services-featured figure',
     '.partner-image', '.photo-frame', '.work-card-media', '.case-media', 'main figure:not(.qrate-logo-tile)',
   ].join(',');
-  claim($$(mediaSel, main).filter((m) => !m.closest('main > section:first-child, .qr-track, .ds-card, .qrate-team, .ds-viewer, dialog, .qrate-marquee')))
+  claim($$(mediaSel, main).filter((m) => !m.closest('main > section:first-child, .qr-track, .wm-track, .ds-card, .qrate-team, .ds-viewer, dialog, .qrate-marquee')))
     .forEach((m) => {
       const img = m.querySelector('img, video');
       gsap.fromTo(m, { clipPath: 'inset(18% 10% 18% 10% round 24px)' }, {
@@ -160,7 +160,7 @@
     '.editorial-faq', '.work-grid', '.resource-grid', '.plans-grid', '.scope-grid', '.guide-grid', '.philosophy-grid',
   ].join(',');
   $$(groupSel, main).forEach((g) => {
-    if (g.closest('main > section:first-child, .qr-track')) return;
+    if (g.closest('main > section:first-child, .qr-track, .wm-track')) return;
     const items = claim([...g.children].filter((c) => c.offsetParent !== null || c.tagName === 'DETAILS'));
     if (!items.length) return;
     gsap.from(items, {
@@ -172,7 +172,7 @@
 
   /* ---------- 6. Loose copy: paragraphs, links and buttons after headings ---------- */
   claim($$('main section:not(:first-child) :is(p, .ds-links, .ds-actions, .hq-actions, .ds-link, .hq-link, .editorial-links)', main)
-    .filter((el) => !el.closest('.qr-track, .ds-card, .ds-index, .ds-faq, .ds-checks, .ds-fact, .qrate-team-grid, dialog, details, figure, .ds-media, li, dd')))
+    .filter((el) => !el.closest('.qr-track, .wm-track, .ds-card, .ds-index, .ds-faq, .ds-checks, .ds-fact, .qrate-team-grid, dialog, details, figure, .ds-media, li, dd')))
     .forEach((el) => {
       gsap.from(el, { y: 24, autoAlpha: 0, duration: 0.9, ease: 'power3.out', clearProps: 'transform,opacity,visibility', scrollTrigger: { trigger: el, start: 'top 92%', once: true } });
     });
