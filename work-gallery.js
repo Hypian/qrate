@@ -51,7 +51,7 @@
     const p = max() ? track.scrollLeft / max() : 1;
     bar.style.transform = `scaleX(${1 / cards.length + p * (1 - 1 / cards.length)})`;
     if (i !== active) { active = i; if (!glide) reveal(cards[i]); }
-    cards.forEach((c, n) => c.classList.toggle('is-active', n === active));
+    cards.forEach((c, n) => { c.classList.toggle('is-active', n === active); c.classList.toggle('is-before', n < active); });
   };
 
   const stopGlide = () => {
@@ -105,7 +105,8 @@
 
   // A card at the side comes into focus first; a second click opens it.
   cards.forEach((card, i) => card.addEventListener('click', e => {
-    if (i === active) return;
+    const r = card.getBoundingClientRect(), t = track.getBoundingClientRect();
+    if (i === active || (r.left >= t.left - 2 && r.right <= t.right + 2 && i > active)) return; // fully in view: open it
     e.preventDefault();
     setStopped(true);
     goTo(i);
