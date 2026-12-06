@@ -105,7 +105,9 @@
       if (img) tl.from(img, { scale: 1.18, duration: 1.8, ease: 'expo.out', clearProps: 'transform' }, 0.2);
     });
     const facts = claim($$('.ds-fact, .hq-thumb, .hq-clients', hero));
-    if (facts.length) tl.from(facts, { y: 24, autoAlpha: 0, duration: 0.8, stagger: 0.08 }, 0.7);
+    // fromTo with clearProps: the thumbnails have a CSS opacity transition, which made a plain .from() settle at 0
+    if (facts.length) tl.fromTo(facts, { y: 24, autoAlpha: 0, transition: 'none' },
+      { y: 0, autoAlpha: 1, duration: 0.8, stagger: 0.08, clearProps: 'transform,opacity,visibility,transition' }, 0.7);
     // Hero media drifts slower than the page
     const drift = hero.querySelector('.ds-hero-media');
     if (drift) {
